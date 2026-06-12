@@ -1,0 +1,1001 @@
+event_id,timestamp,source_ip,destination_ip,hostname,username,session_id,event_type,process,protocol,destination_port,status,severity,country,user_agent,action,log_source,message
+EVT-000311,2026-06-11 11:49:41,192.168.1.20,192.168.1.100,FW01,service_account,SID-176406,dns_query,nginx,SSH,80,failed,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000913,2026-06-11 11:05:20,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-843869,http_request,nginx,HTTPS,80,blocked,High,Russia,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000304,2026-06-11 17:21:31,192.168.1.20,192.168.1.100,FW01,admin,SID-784679,dns_query,sshd,TCP,53,success,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000971,2026-06-11 13:00:20,185.220.101.45,192.168.1.100,FW01,unknown,SID-839953,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000227,2026-06-11 16:14:52,192.168.1.20,192.168.1.101,AUTH01,root,SID-258660,login,nginx,SSH,22,success,Medium,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000290,2026-06-11 17:49:13,192.168.1.10,192.168.1.100,FW01,root,SID-342320,ssh,systemd-resolved,HTTP,80,success,Medium,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000694,2026-06-11 14:45:47,192.168.1.20,192.168.1.101,WEB01,admin,SID-405460,dns_query,systemd-resolved,HTTP,8080,success,Low,Germany,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000578,2026-06-11 14:03:47,192.168.1.10,192.168.1.101,FW01,guest,SID-864294,dns_query,systemd-resolved,HTTPS,8080,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000457,2026-06-11 12:21:32,192.168.1.10,192.168.1.100,FW01,analyst,SID-204853,ssh,systemd-resolved,TCP,8080,failed,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000028,2026-06-11 08:02:25,192.168.1.10,192.168.1.101,FW01,admin,SID-167867,http_request,apache2,HTTPS,53,failed,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000427,2026-06-11 09:08:06,192.168.1.10,192.168.1.101,DB01,jhonatan,SID-115832,ssh,nginx,UDP,80,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000376,2026-06-11 18:39:14,10.0.0.5,10.0.0.10,FW01,analyst,SID-245511,login,sshd,TCP,80,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000328,2026-06-11 12:46:47,192.168.1.15,192.168.1.101,AUTH01,service_account,SID-873718,dns_query,sshd,UDP,80,success,Low,Brazil,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000014,2026-06-11 19:31:17,10.0.0.8,10.0.0.10,WEB01,guest,SID-269559,login,sshd,SSH,22,failed,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000502,2026-06-11 08:32:51,10.0.0.5,192.168.1.100,WEB01,root,SID-232491,http_request,apache2,TCP,443,success,Low,Brazil,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000208,2026-06-11 11:50:31,10.0.0.5,192.168.1.100,FW01,guest,SID-263292,login,nginx,HTTP,80,success,Low,United States,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000601,2026-06-11 15:57:11,192.168.1.10,192.168.1.100,WEB01,admin,SID-218733,dns_query,sshd,TCP,22,success,Medium,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000059,2026-06-11 13:32:00,192.168.1.15,192.168.1.101,AUTH01,service_account,SID-813546,ssh,nginx,HTTP,443,success,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000076,2026-06-11 13:20:48,192.168.1.15,192.168.1.101,FW01,service_account,SID-454733,login,sshd,TCP,53,failed,Low,United States,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000905,2026-06-11 11:04:00,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-349111,http_request,nginx,HTTPS,443,blocked,High,Russia,Mozilla/5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000654,2026-06-11 19:37:58,192.168.1.20,192.168.1.100,WEB01,admin,SID-165388,ssh,nginx,UDP,443,failed,Medium,Germany,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000234,2026-06-11 18:51:28,192.168.1.15,192.168.1.100,DB01,service_account,SID-605969,http_request,apache2,UDP,443,failed,Low,Brazil,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000279,2026-06-11 09:34:40,10.0.0.5,192.168.1.101,AUTH01,analyst,SID-696468,ssh,systemd-resolved,SSH,22,failed,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000727,2026-06-11 09:02:36,91.240.118.172,10.0.0.10,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000505,2026-06-11 17:32:11,10.0.0.5,10.0.0.10,WEB02,analyst,SID-894477,login,nginx,HTTPS,53,success,Low,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000858,2026-06-11 10:03:48,91.240.118.172,192.168.1.101,WEB01,unknown,SID-865617,port_scan,firewall,TCP,139,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000039,2026-06-11 09:44:19,192.168.1.10,10.0.0.10,FW01,analyst,SID-564890,http_request,systemd-resolved,UDP,53,failed,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000504,2026-06-11 10:21:40,192.168.1.20,10.0.0.10,WEB02,jhonatan,SID-461877,ssh,systemd-resolved,HTTPS,80,success,Low,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000439,2026-06-11 10:12:22,10.0.0.8,192.168.1.101,WEB01,analyst,SID-850219,http_request,apache2,TCP,443,success,Medium,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000430,2026-06-11 10:55:38,192.168.1.10,192.168.1.100,AUTH01,jhonatan,SID-914184,login,nginx,UDP,443,success,Low,Brazil,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000645,2026-06-11 12:25:43,10.0.0.5,192.168.1.100,WEB01,service_account,SID-171992,ssh,sshd,UDP,80,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000583,2026-06-11 12:50:16,192.168.1.20,192.168.1.101,FW01,jhonatan,SID-369803,ssh,sshd,HTTPS,8080,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000944,2026-06-11 12:13:00,91.240.118.172,192.168.1.100,AUTH01,admin,SID-499337,suspicious_login,sshd,SSH,22,success,High,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000736,2026-06-11 09:03:30,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000463,2026-06-11 14:50:41,192.168.1.15,10.0.0.10,AUTH01,service_account,SID-935959,dns_query,apache2,SSH,8080,success,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000341,2026-06-11 09:11:09,192.168.1.20,192.168.1.101,DB01,jhonatan,SID-812107,dns_query,sshd,UDP,22,failed,Medium,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000866,2026-06-11 10:04:20,91.240.118.172,192.168.1.100,WEB01,unknown,SID-795065,port_scan,firewall,TCP,80,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000663,2026-06-11 15:25:55,192.168.1.20,192.168.1.101,AUTH01,guest,SID-450327,dns_query,nginx,TCP,443,success,Low,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000587,2026-06-11 12:21:40,192.168.1.20,192.168.1.100,AUTH01,root,SID-997908,http_request,nginx,HTTPS,443,success,Low,Germany,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000777,2026-06-11 09:07:36,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000720,2026-06-11 09:01:54,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000574,2026-06-11 14:20:39,192.168.1.10,192.168.1.100,AUTH01,root,SID-890228,login,systemd-resolved,HTTP,8080,failed,Low,Brazil,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000608,2026-06-11 16:14:23,10.0.0.5,192.168.1.100,AUTH01,jhonatan,SID-920614,ssh,systemd-resolved,HTTPS,53,failed,Low,Germany,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000657,2026-06-11 14:11:05,192.168.1.10,10.0.0.10,WEB02,root,SID-428639,dns_query,apache2,UDP,8080,success,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000924,2026-06-11 11:07:10,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-399526,http_request,apache2,HTTPS,443,blocked,Medium,China,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000792,2026-06-11 09:09:06,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000426,2026-06-11 15:23:31,10.0.0.8,192.168.1.101,AUTH01,root,SID-186993,http_request,sshd,HTTPS,8080,success,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000093,2026-06-11 11:05:09,192.168.1.20,192.168.1.100,AUTH01,guest,SID-996968,login,sshd,UDP,22,failed,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000681,2026-06-11 18:48:22,10.0.0.8,10.0.0.10,WEB01,analyst,SID-502059,dns_query,apache2,HTTP,80,success,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000325,2026-06-11 19:16:00,192.168.1.20,192.168.1.100,FW01,jhonatan,SID-965698,login,systemd-resolved,SSH,8080,success,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000212,2026-06-11 13:55:10,10.0.0.8,192.168.1.100,WEB01,admin,SID-584172,ssh,systemd-resolved,HTTPS,443,success,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000741,2026-06-11 09:04:00,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000153,2026-06-11 12:42:37,192.168.1.15,192.168.1.100,FW01,admin,SID-850770,http_request,nginx,UDP,8080,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000274,2026-06-11 10:32:01,192.168.1.10,10.0.0.10,FW01,root,SID-552808,ssh,sshd,UDP,80,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000537,2026-06-11 17:28:15,192.168.1.15,10.0.0.10,WEB02,admin,SID-615664,dns_query,systemd-resolved,TCP,8080,success,Medium,Brazil,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000360,2026-06-11 19:10:19,192.168.1.20,10.0.0.10,WEB01,admin,SID-107750,dns_query,sshd,SSH,22,failed,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000898,2026-06-11 11:02:50,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-508383,http_request,apache2,HTTP,80,blocked,Medium,China,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000810,2026-06-11 10:00:36,91.240.118.172,10.0.0.10,WEB01,unknown,SID-735734,port_scan,firewall,TCP,8080,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000051,2026-06-11 14:12:29,192.168.1.20,192.168.1.101,DB01,root,SID-470933,login,systemd-resolved,SSH,53,success,Medium,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000451,2026-06-11 19:53:07,10.0.0.8,192.168.1.100,WEB02,root,SID-137423,http_request,nginx,SSH,80,success,Low,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000781,2026-06-11 09:08:00,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000628,2026-06-11 11:13:50,10.0.0.5,192.168.1.101,WEB02,analyst,SID-450526,ssh,nginx,SSH,22,failed,Medium,Brazil,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000374,2026-06-11 13:38:11,192.168.1.20,192.168.1.100,AUTH01,service_account,SID-479201,login,apache2,SSH,80,success,Medium,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000664,2026-06-11 14:20:31,10.0.0.5,10.0.0.10,WEB01,analyst,SID-210558,ssh,nginx,UDP,80,failed,Medium,Brazil,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000057,2026-06-11 18:17:44,10.0.0.5,192.168.1.101,DB01,root,SID-645285,ssh,nginx,SSH,443,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000298,2026-06-11 15:07:48,192.168.1.15,192.168.1.101,WEB02,admin,SID-136814,dns_query,nginx,UDP,53,success,Low,Brazil,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000246,2026-06-11 14:42:59,10.0.0.8,10.0.0.10,WEB02,admin,SID-766014,dns_query,apache2,UDP,22,failed,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000267,2026-06-11 10:02:27,192.168.1.15,10.0.0.10,FW01,analyst,SID-883224,login,systemd-resolved,HTTP,8080,success,Low,United States,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000032,2026-06-11 09:09:03,10.0.0.8,192.168.1.100,WEB02,jhonatan,SID-821744,http_request,sshd,UDP,443,success,Low,United States,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000874,2026-06-11 10:04:52,91.240.118.172,192.168.1.100,DB01,unknown,SID-126615,port_scan,firewall,TCP,22,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000850,2026-06-11 10:03:16,91.240.118.172,192.168.1.101,WEB02,unknown,SID-588112,port_scan,firewall,TCP,23,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000740,2026-06-11 09:03:54,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000566,2026-06-11 17:05:44,10.0.0.8,10.0.0.10,FW01,jhonatan,SID-167866,http_request,nginx,TCP,80,success,Medium,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000570,2026-06-11 14:03:44,10.0.0.5,10.0.0.10,AUTH01,service_account,SID-144347,login,nginx,SSH,80,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000637,2026-06-11 11:58:33,192.168.1.15,192.168.1.101,AUTH01,root,SID-269713,http_request,systemd-resolved,UDP,80,success,Medium,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000622,2026-06-11 14:21:43,192.168.1.10,192.168.1.101,AUTH01,root,SID-744975,http_request,sshd,UDP,8080,failed,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000157,2026-06-11 15:18:43,192.168.1.10,10.0.0.10,WEB01,service_account,SID-727742,dns_query,sshd,UDP,22,success,Medium,Germany,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000961,2026-06-11 13:00:00,185.220.101.45,192.168.1.101,FW01,unknown,SID-711607,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000269,2026-06-11 10:08:37,192.168.1.20,192.168.1.101,FW01,jhonatan,SID-695283,login,systemd-resolved,HTTPS,8080,success,Low,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000171,2026-06-11 14:39:47,192.168.1.20,10.0.0.10,AUTH01,service_account,SID-597074,login,systemd-resolved,SSH,53,success,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000005,2026-06-11 19:00:31,192.168.1.20,192.168.1.101,DB01,root,SID-400594,http_request,sshd,HTTPS,53,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000759,2026-06-11 09:05:48,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000661,2026-06-11 17:51:48,10.0.0.8,192.168.1.100,DB01,admin,SID-604643,login,nginx,UDP,8080,success,Low,United States,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000756,2026-06-11 09:05:30,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000965,2026-06-11 13:00:08,185.220.101.45,10.0.0.10,FW01,unknown,SID-767133,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000300,2026-06-11 10:42:20,192.168.1.15,192.168.1.100,DB01,service_account,SID-241324,dns_query,apache2,TCP,443,failed,Low,United States,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000363,2026-06-11 16:44:33,192.168.1.10,10.0.0.10,AUTH01,root,SID-449412,dns_query,systemd-resolved,UDP,443,success,Low,Germany,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000827,2026-06-11 10:01:44,91.240.118.172,192.168.1.101,WEB01,unknown,SID-511489,port_scan,firewall,TCP,3306,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000951,2026-06-11 12:20:00,45.155.205.233,192.168.1.100,AUTH01,admin,SID-846883,suspicious_login,sshd,SSH,22,success,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000734,2026-06-11 09:03:18,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000927,2026-06-11 11:07:40,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-400784,http_request,nginx,HTTP,80,blocked,High,China,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000275,2026-06-11 15:19:28,192.168.1.15,10.0.0.10,WEB02,service_account,SID-267937,dns_query,sshd,TCP,53,success,Low,United States,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000042,2026-06-11 12:15:41,192.168.1.10,10.0.0.10,WEB02,jhonatan,SID-610518,dns_query,sshd,HTTPS,53,failed,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000255,2026-06-11 13:50:05,192.168.1.20,192.168.1.100,WEB01,jhonatan,SID-976890,dns_query,systemd-resolved,HTTP,22,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000678,2026-06-11 12:31:53,10.0.0.8,10.0.0.10,AUTH01,root,SID-539752,ssh,nginx,HTTP,8080,success,Low,Germany,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000511,2026-06-11 19:16:39,192.168.1.20,10.0.0.10,FW01,analyst,SID-274393,dns_query,sshd,UDP,8080,success,Medium,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000782,2026-06-11 09:08:06,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000118,2026-06-11 11:55:23,192.168.1.10,10.0.0.10,FW01,guest,SID-168411,http_request,systemd-resolved,HTTPS,22,failed,Low,Brazil,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000117,2026-06-11 17:26:12,10.0.0.5,10.0.0.10,DB01,analyst,SID-260993,http_request,systemd-resolved,SSH,443,success,Low,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000019,2026-06-11 09:41:27,192.168.1.20,192.168.1.101,FW01,analyst,SID-330961,http_request,nginx,HTTP,80,failed,Low,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000684,2026-06-11 08:18:16,192.168.1.10,10.0.0.10,WEB01,jhonatan,SID-379323,ssh,apache2,HTTPS,53,success,Low,Brazil,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000540,2026-06-11 11:59:05,192.168.1.20,192.168.1.100,WEB02,analyst,SID-978794,http_request,nginx,UDP,8080,success,Low,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000098,2026-06-11 16:00:28,192.168.1.15,192.168.1.101,DB01,guest,SID-199164,dns_query,nginx,SSH,8080,failed,Medium,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000264,2026-06-11 14:51:48,192.168.1.10,192.168.1.101,AUTH01,admin,SID-857984,ssh,sshd,UDP,53,success,Low,United States,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000034,2026-06-11 09:00:02,10.0.0.8,10.0.0.10,WEB01,analyst,SID-233492,ssh,sshd,TCP,443,success,Medium,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000045,2026-06-11 13:55:45,192.168.1.15,10.0.0.10,FW01,jhonatan,SID-391589,http_request,sshd,HTTP,22,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000166,2026-06-11 14:57:12,10.0.0.5,192.168.1.100,WEB01,root,SID-852906,login,apache2,UDP,22,success,Low,Germany,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000544,2026-06-11 17:16:44,192.168.1.20,10.0.0.10,WEB02,service_account,SID-517205,http_request,sshd,UDP,22,failed,Medium,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000173,2026-06-11 09:05:39,10.0.0.5,192.168.1.100,AUTH01,guest,SID-476545,http_request,nginx,TCP,53,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000337,2026-06-11 18:05:51,192.168.1.15,192.168.1.100,WEB02,jhonatan,SID-533886,dns_query,sshd,HTTPS,8080,success,Low,Germany,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000923,2026-06-11 11:07:00,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-813612,http_request,nginx,HTTPS,80,failed,Medium,Russia,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000627,2026-06-11 19:48:36,192.168.1.10,192.168.1.100,WEB02,admin,SID-571599,dns_query,sshd,UDP,53,success,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000669,2026-06-11 17:52:40,10.0.0.5,192.168.1.101,AUTH01,admin,SID-994205,http_request,apache2,HTTP,53,success,Medium,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000320,2026-06-11 18:06:43,10.0.0.5,192.168.1.101,WEB02,root,SID-783612,login,sshd,UDP,22,success,Low,United States,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000172,2026-06-11 19:06:30,192.168.1.20,192.168.1.101,AUTH01,jhonatan,SID-313370,ssh,nginx,HTTPS,53,success,Low,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000991,2026-06-11 13:01:00,185.220.101.45,192.168.1.101,FW01,unknown,SID-426471,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000977,2026-06-11 13:00:32,185.220.101.45,192.168.1.100,FW01,unknown,SID-418374,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000186,2026-06-11 10:36:50,192.168.1.20,192.168.1.100,FW01,guest,SID-457419,login,sshd,TCP,443,success,Low,United States,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000310,2026-06-11 17:56:07,192.168.1.20,192.168.1.101,DB01,analyst,SID-524101,http_request,sshd,TCP,53,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000072,2026-06-11 15:12:08,192.168.1.10,10.0.0.10,AUTH01,guest,SID-232032,login,sshd,UDP,22,success,Medium,Brazil,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000070,2026-06-11 08:32:22,10.0.0.8,10.0.0.10,DB01,root,SID-234247,ssh,sshd,HTTP,53,failed,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000126,2026-06-11 10:01:04,192.168.1.20,10.0.0.10,AUTH01,admin,SID-598081,login,nginx,SSH,8080,failed,Low,Brazil,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000972,2026-06-11 13:00:22,185.220.101.45,192.168.1.101,FW01,unknown,SID-230090,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000145,2026-06-11 14:32:59,10.0.0.5,192.168.1.101,FW01,analyst,SID-384325,dns_query,systemd-resolved,HTTPS,22,failed,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000761,2026-06-11 09:06:00,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000980,2026-06-11 13:00:38,185.220.101.45,192.168.1.101,FW01,unknown,SID-990258,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000648,2026-06-11 12:57:15,192.168.1.15,192.168.1.100,WEB02,service_account,SID-275102,dns_query,nginx,SSH,53,failed,Low,Germany,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000357,2026-06-11 15:39:22,192.168.1.15,192.168.1.100,WEB01,jhonatan,SID-104971,login,systemd-resolved,UDP,53,failed,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000625,2026-06-11 10:22:45,10.0.0.5,10.0.0.10,WEB01,analyst,SID-584382,ssh,nginx,SSH,8080,success,Low,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000345,2026-06-11 08:09:48,10.0.0.5,192.168.1.100,AUTH01,jhonatan,SID-471415,ssh,nginx,HTTPS,22,success,Medium,Germany,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000480,2026-06-11 12:37:36,10.0.0.5,192.168.1.100,AUTH01,guest,SID-714236,ssh,systemd-resolved,HTTPS,443,failed,Medium,Germany,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000672,2026-06-11 12:32:30,192.168.1.10,192.168.1.100,WEB02,jhonatan,SID-826016,ssh,nginx,TCP,53,success,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000839,2026-06-11 10:02:32,91.240.118.172,192.168.1.100,WEB01,unknown,SID-314286,port_scan,firewall,TCP,21,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000062,2026-06-11 13:54:53,192.168.1.10,10.0.0.10,AUTH01,analyst,SID-696876,ssh,systemd-resolved,HTTP,80,failed,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000446,2026-06-11 13:33:30,192.168.1.10,192.168.1.101,FW01,jhonatan,SID-816606,http_request,nginx,UDP,80,success,Medium,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000294,2026-06-11 14:50:46,10.0.0.8,192.168.1.101,FW01,guest,SID-380450,login,sshd,HTTPS,53,failed,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000388,2026-06-11 16:48:38,192.168.1.15,192.168.1.100,WEB01,admin,SID-666069,ssh,sshd,TCP,80,success,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000642,2026-06-11 17:32:11,192.168.1.10,192.168.1.101,FW01,root,SID-542817,dns_query,apache2,HTTPS,53,success,Low,Brazil,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000088,2026-06-11 18:28:50,192.168.1.15,192.168.1.100,FW01,analyst,SID-217301,ssh,nginx,HTTPS,80,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000247,2026-06-11 15:29:44,192.168.1.20,192.168.1.100,AUTH01,root,SID-105610,dns_query,sshd,SSH,8080,success,Medium,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000604,2026-06-11 14:40:06,10.0.0.8,192.168.1.101,AUTH01,root,SID-405722,ssh,systemd-resolved,TCP,22,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000108,2026-06-11 08:17:43,192.168.1.15,192.168.1.101,DB01,guest,SID-144364,http_request,nginx,UDP,443,success,Low,Germany,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000077,2026-06-11 13:38:23,192.168.1.10,192.168.1.100,WEB02,analyst,SID-390152,ssh,sshd,UDP,53,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000595,2026-06-11 08:24:43,10.0.0.8,192.168.1.101,AUTH01,jhonatan,SID-713459,ssh,sshd,HTTP,80,success,Medium,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000404,2026-06-11 17:58:16,192.168.1.20,192.168.1.100,DB01,analyst,SID-775680,login,systemd-resolved,HTTPS,22,failed,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000151,2026-06-11 17:13:36,192.168.1.15,192.168.1.100,FW01,root,SID-139607,http_request,systemd-resolved,HTTPS,80,success,Low,Germany,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000204,2026-06-11 08:46:43,192.168.1.20,10.0.0.10,WEB01,root,SID-837071,dns_query,sshd,SSH,22,success,Medium,United States,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000454,2026-06-11 14:09:46,10.0.0.8,10.0.0.10,WEB01,admin,SID-305620,http_request,systemd-resolved,HTTP,80,success,Medium,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000588,2026-06-11 15:27:56,10.0.0.8,10.0.0.10,WEB02,analyst,SID-384299,login,nginx,TCP,22,success,Low,Germany,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000415,2026-06-11 10:53:13,192.168.1.15,192.168.1.100,AUTH01,service_account,SID-477586,login,sshd,HTTPS,8080,success,Low,Brazil,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000962,2026-06-11 13:00:02,185.220.101.45,192.168.1.101,FW01,unknown,SID-859250,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000183,2026-06-11 15:27:47,192.168.1.15,192.168.1.101,DB01,guest,SID-234655,ssh,sshd,TCP,80,success,Medium,Germany,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000178,2026-06-11 19:23:56,10.0.0.8,192.168.1.101,DB01,guest,SID-362324,dns_query,systemd-resolved,HTTP,80,success,Medium,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000273,2026-06-11 13:45:23,10.0.0.5,192.168.1.100,WEB02,service_account,SID-494037,ssh,systemd-resolved,HTTPS,8080,failed,Low,Brazil,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000146,2026-06-11 09:33:19,192.168.1.20,10.0.0.10,FW01,guest,SID-342266,login,apache2,SSH,53,success,Medium,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000458,2026-06-11 10:48:47,10.0.0.8,10.0.0.10,FW01,guest,SID-968016,ssh,systemd-resolved,HTTP,22,success,Low,Brazil,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000941,2026-06-11 12:10:00,185.220.101.45,192.168.1.100,WEB01,admin,SID-531787,suspicious_login,sshd,SSH,22,failed,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000872,2026-06-11 10:04:44,91.240.118.172,192.168.1.101,WEB01,unknown,SID-258761,port_scan,firewall,TCP,3389,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000440,2026-06-11 10:18:19,10.0.0.8,10.0.0.10,FW01,root,SID-368096,ssh,sshd,HTTPS,22,success,Low,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000159,2026-06-11 16:53:07,192.168.1.15,192.168.1.101,FW01,guest,SID-631465,login,apache2,SSH,80,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000953,2026-06-11 12:22:00,203.0.113.10,10.0.0.10,WEB01,root,SID-646249,suspicious_login,sshd,SSH,22,success,Critical,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000521,2026-06-11 14:56:15,10.0.0.8,10.0.0.10,WEB01,guest,SID-316257,ssh,apache2,TCP,53,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000579,2026-06-11 15:17:06,192.168.1.10,10.0.0.10,FW01,jhonatan,SID-423727,dns_query,nginx,HTTP,53,success,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000712,2026-06-11 09:01:06,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000315,2026-06-11 09:58:12,192.168.1.20,192.168.1.101,WEB02,analyst,SID-283977,dns_query,nginx,HTTPS,8080,success,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000205,2026-06-11 11:29:00,192.168.1.15,192.168.1.100,WEB01,guest,SID-215985,login,nginx,TCP,443,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000464,2026-06-11 16:45:20,192.168.1.10,10.0.0.10,AUTH01,root,SID-132243,ssh,apache2,UDP,53,success,Low,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000421,2026-06-11 16:24:59,192.168.1.10,192.168.1.101,WEB01,service_account,SID-841669,http_request,nginx,HTTPS,22,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000793,2026-06-11 09:09:12,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000043,2026-06-11 15:35:10,192.168.1.15,10.0.0.10,FW01,service_account,SID-958169,login,apache2,SSH,80,success,Medium,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000692,2026-06-11 11:24:56,10.0.0.8,192.168.1.101,WEB02,root,SID-217482,ssh,sshd,UDP,443,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000708,2026-06-11 09:00:42,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000403,2026-06-11 08:20:54,10.0.0.8,10.0.0.10,DB01,root,SID-583796,ssh,systemd-resolved,SSH,443,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000149,2026-06-11 18:33:02,192.168.1.15,192.168.1.101,DB01,jhonatan,SID-148412,dns_query,sshd,TCP,80,success,Low,Brazil,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000260,2026-06-11 13:01:12,192.168.1.10,10.0.0.10,AUTH01,service_account,SID-194631,http_request,systemd-resolved,HTTPS,443,success,Low,Brazil,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000226,2026-06-11 09:28:45,10.0.0.5,192.168.1.100,DB01,root,SID-943441,ssh,systemd-resolved,TCP,8080,success,Low,Brazil,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000313,2026-06-11 16:50:20,192.168.1.15,10.0.0.10,WEB01,service_account,SID-978847,http_request,sshd,HTTP,8080,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000410,2026-06-11 12:08:51,10.0.0.5,192.168.1.100,WEB02,guest,SID-964911,http_request,sshd,UDP,80,success,Medium,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000651,2026-06-11 18:24:22,10.0.0.8,192.168.1.101,WEB02,jhonatan,SID-146791,http_request,sshd,SSH,8080,success,Low,Germany,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000647,2026-06-11 09:30:53,192.168.1.20,10.0.0.10,FW01,service_account,SID-979111,http_request,apache2,TCP,80,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000919,2026-06-11 11:06:20,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-302962,http_request,nginx,HTTP,80,blocked,High,Netherlands,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000239,2026-06-11 19:35:20,10.0.0.5,192.168.1.100,DB01,service_account,SID-391373,ssh,apache2,TCP,8080,failed,Low,Germany,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000465,2026-06-11 15:47:47,192.168.1.15,192.168.1.100,AUTH01,root,SID-867419,login,sshd,HTTP,53,failed,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000459,2026-06-11 10:24:20,192.168.1.20,192.168.1.100,FW01,root,SID-985382,ssh,sshd,HTTP,443,success,Medium,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000366,2026-06-11 17:16:51,192.168.1.10,10.0.0.10,WEB02,root,SID-134226,login,apache2,HTTPS,8080,failed,Medium,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000847,2026-06-11 10:03:04,91.240.118.172,192.168.1.100,WEB01,unknown,SID-508288,port_scan,firewall,TCP,445,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000395,2026-06-11 14:11:24,10.0.0.5,192.168.1.100,AUTH01,analyst,SID-207809,ssh,sshd,HTTP,80,success,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000322,2026-06-11 10:32:53,10.0.0.5,192.168.1.100,FW01,analyst,SID-829466,dns_query,sshd,HTTP,53,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000925,2026-06-11 11:07:20,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-576607,http_request,apache2,HTTP,80,failed,High,Netherlands,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000189,2026-06-11 13:57:38,10.0.0.8,10.0.0.10,WEB02,root,SID-597607,ssh,sshd,UDP,53,success,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000487,2026-06-11 18:50:36,192.168.1.15,192.168.1.100,WEB01,admin,SID-946906,http_request,systemd-resolved,SSH,443,failed,Low,United States,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000674,2026-06-11 17:36:56,192.168.1.15,10.0.0.10,FW01,analyst,SID-760381,http_request,sshd,UDP,8080,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000306,2026-06-11 18:35:37,192.168.1.20,192.168.1.101,DB01,admin,SID-498036,http_request,apache2,TCP,53,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000449,2026-06-11 19:16:55,10.0.0.5,10.0.0.10,AUTH01,admin,SID-519157,http_request,nginx,HTTPS,443,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000990,2026-06-11 13:00:58,185.220.101.45,10.0.0.10,FW01,unknown,SID-501105,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000287,2026-06-11 09:37:46,10.0.0.5,192.168.1.101,WEB02,admin,SID-590135,http_request,nginx,HTTP,8080,success,Medium,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000848,2026-06-11 10:03:08,91.240.118.172,10.0.0.10,WEB01,unknown,SID-862301,port_scan,firewall,TCP,53,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000943,2026-06-11 12:12:00,45.155.205.233,10.0.0.10,AUTH01,root,SID-432049,suspicious_login,sshd,SSH,22,failed,Critical,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000638,2026-06-11 09:29:35,192.168.1.10,192.168.1.100,AUTH01,guest,SID-996176,http_request,sshd,UDP,80,success,Medium,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000252,2026-06-11 15:33:39,10.0.0.8,192.168.1.101,WEB02,admin,SID-803827,dns_query,sshd,HTTP,53,failed,Low,Brazil,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000796,2026-06-11 09:09:30,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000230,2026-06-11 09:14:39,10.0.0.8,192.168.1.100,WEB01,admin,SID-526429,ssh,apache2,HTTPS,22,failed,Low,Germany,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000493,2026-06-11 10:41:58,192.168.1.20,10.0.0.10,WEB02,guest,SID-509138,http_request,nginx,TCP,80,failed,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000881,2026-06-11 11:00:00,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-544642,http_request,apache2,HTTP,443,blocked,Medium,China,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000837,2026-06-11 10:02:24,91.240.118.172,192.168.1.100,WEB01,unknown,SID-290333,port_scan,firewall,TCP,25,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000033,2026-06-11 12:58:20,192.168.1.15,10.0.0.10,WEB01,service_account,SID-992332,login,sshd,UDP,8080,success,Low,Brazil,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000577,2026-06-11 14:12:06,192.168.1.10,192.168.1.101,DB01,admin,SID-734923,dns_query,nginx,TCP,22,failed,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000288,2026-06-11 11:32:00,192.168.1.10,192.168.1.101,DB01,root,SID-182802,dns_query,sshd,TCP,8080,success,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000698,2026-06-11 08:40:44,10.0.0.5,192.168.1.100,WEB02,analyst,SID-100395,ssh,sshd,HTTP,443,failed,Medium,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000477,2026-06-11 17:36:27,192.168.1.10,192.168.1.101,WEB01,admin,SID-354352,login,nginx,UDP,80,success,Medium,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000728,2026-06-11 09:02:42,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000020,2026-06-11 12:38:17,10.0.0.8,10.0.0.10,DB01,analyst,SID-731225,dns_query,apache2,SSH,8080,failed,Low,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000195,2026-06-11 14:56:47,10.0.0.5,192.168.1.101,FW01,jhonatan,SID-151153,login,nginx,HTTPS,22,success,Low,United States,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000989,2026-06-11 13:00:56,185.220.101.45,192.168.1.101,FW01,unknown,SID-945669,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000411,2026-06-11 09:38:38,192.168.1.20,10.0.0.10,FW01,analyst,SID-237785,dns_query,sshd,HTTPS,53,success,Low,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000891,2026-06-11 11:01:40,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-940346,http_request,nginx,HTTP,443,failed,Medium,China,Mozilla/5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000156,2026-06-11 17:28:22,192.168.1.10,192.168.1.101,WEB02,root,SID-629227,login,nginx,UDP,443,success,Low,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000473,2026-06-11 19:52:07,10.0.0.8,10.0.0.10,FW01,root,SID-767701,http_request,apache2,SSH,22,success,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000914,2026-06-11 11:05:30,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-478797,http_request,nginx,HTTPS,80,failed,High,China,Mozilla/5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000752,2026-06-11 09:05:06,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000780,2026-06-11 09:07:54,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000219,2026-06-11 14:15:56,10.0.0.5,192.168.1.100,WEB01,analyst,SID-293301,login,nginx,HTTP,8080,failed,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000056,2026-06-11 14:40:16,192.168.1.20,10.0.0.10,FW01,root,SID-155793,http_request,nginx,UDP,8080,success,Medium,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000688,2026-06-11 17:42:21,10.0.0.8,10.0.0.10,AUTH01,jhonatan,SID-209714,login,nginx,TCP,443,success,Medium,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000334,2026-06-11 18:00:06,10.0.0.8,192.168.1.100,WEB01,service_account,SID-361193,login,apache2,HTTP,80,success,Medium,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000160,2026-06-11 18:16:14,10.0.0.5,192.168.1.101,DB01,jhonatan,SID-685343,http_request,sshd,UDP,22,failed,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000286,2026-06-11 14:05:48,192.168.1.15,192.168.1.101,AUTH01,root,SID-304162,login,nginx,HTTP,80,success,Low,Brazil,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000048,2026-06-11 19:28:46,192.168.1.10,192.168.1.101,WEB01,admin,SID-262211,ssh,systemd-resolved,HTTP,22,success,Low,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000399,2026-06-11 09:21:27,192.168.1.20,192.168.1.100,DB01,jhonatan,SID-996216,http_request,nginx,SSH,8080,success,Medium,Germany,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000543,2026-06-11 17:23:13,192.168.1.15,10.0.0.10,AUTH01,service_account,SID-821178,ssh,apache2,HTTP,53,success,Medium,United States,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000119,2026-06-11 11:31:54,192.168.1.20,192.168.1.101,FW01,guest,SID-587771,http_request,systemd-resolved,HTTP,8080,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000456,2026-06-11 18:48:01,10.0.0.5,192.168.1.101,WEB02,admin,SID-433120,http_request,apache2,HTTP,443,success,Medium,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000960,2026-06-11 12:29:00,185.220.101.45,192.168.1.100,AUTH01,root,SID-306630,suspicious_login,sshd,SSH,22,success,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000194,2026-06-11 08:06:20,192.168.1.10,192.168.1.101,WEB01,analyst,SID-118297,http_request,systemd-resolved,SSH,80,failed,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000779,2026-06-11 09:07:48,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000040,2026-06-11 19:44:30,192.168.1.20,192.168.1.100,FW01,analyst,SID-114677,login,nginx,HTTP,53,failed,Medium,Germany,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000999,2026-06-11 13:01:16,185.220.101.45,192.168.1.101,FW01,unknown,SID-814633,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000730,2026-06-11 09:02:54,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000468,2026-06-11 08:20:11,10.0.0.8,192.168.1.101,WEB01,admin,SID-213951,http_request,systemd-resolved,HTTP,80,failed,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000811,2026-06-11 10:00:40,91.240.118.172,192.168.1.100,DB01,unknown,SID-828643,port_scan,firewall,TCP,3306,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000475,2026-06-11 10:41:56,10.0.0.5,10.0.0.10,WEB01,guest,SID-483756,dns_query,nginx,SSH,53,success,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000258,2026-06-11 16:38:08,10.0.0.5,192.168.1.101,AUTH01,service_account,SID-699165,ssh,nginx,HTTP,443,success,Low,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000479,2026-06-11 08:47:51,10.0.0.8,192.168.1.101,FW01,jhonatan,SID-129059,dns_query,nginx,TCP,53,failed,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000361,2026-06-11 12:21:13,192.168.1.15,192.168.1.101,DB01,jhonatan,SID-891968,http_request,nginx,UDP,53,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000486,2026-06-11 12:00:34,10.0.0.5,10.0.0.10,WEB02,guest,SID-175075,login,apache2,TCP,22,success,Medium,United States,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000358,2026-06-11 08:45:38,192.168.1.15,192.168.1.101,AUTH01,root,SID-602760,ssh,systemd-resolved,UDP,443,success,Low,United States,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000100,2026-06-11 17:11:11,10.0.0.5,192.168.1.100,WEB02,service_account,SID-599211,dns_query,sshd,HTTPS,22,failed,Low,United States,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000614,2026-06-11 08:59:15,10.0.0.8,192.168.1.100,WEB02,admin,SID-281844,login,nginx,TCP,53,success,Low,Brazil,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000877,2026-06-11 10:05:04,91.240.118.172,10.0.0.10,DB01,unknown,SID-670253,port_scan,firewall,TCP,3306,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000414,2026-06-11 10:54:49,10.0.0.5,192.168.1.100,WEB02,root,SID-511513,dns_query,apache2,SSH,443,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000209,2026-06-11 19:30:57,192.168.1.10,192.168.1.100,FW01,jhonatan,SID-359700,ssh,nginx,TCP,53,success,Low,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000079,2026-06-11 14:31:41,10.0.0.5,10.0.0.10,DB01,guest,SID-327225,http_request,sshd,UDP,443,success,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000452,2026-06-11 17:27:25,192.168.1.20,10.0.0.10,AUTH01,jhonatan,SID-284126,ssh,nginx,UDP,53,success,Low,Brazil,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000809,2026-06-11 10:00:32,91.240.118.172,10.0.0.10,WEB01,unknown,SID-379681,port_scan,firewall,TCP,445,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000659,2026-06-11 19:13:40,192.168.1.10,192.168.1.100,WEB01,analyst,SID-915119,dns_query,nginx,SSH,443,success,Medium,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000097,2026-06-11 12:18:40,192.168.1.20,10.0.0.10,AUTH01,guest,SID-388720,dns_query,systemd-resolved,SSH,443,success,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000988,2026-06-11 13:00:54,185.220.101.45,192.168.1.100,FW01,unknown,SID-891260,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000800,2026-06-11 09:09:54,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000448,2026-06-11 19:36:03,10.0.0.8,192.168.1.101,WEB01,root,SID-100613,dns_query,systemd-resolved,UDP,53,failed,Medium,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000016,2026-06-11 10:01:17,192.168.1.10,192.168.1.100,DB01,service_account,SID-573248,dns_query,sshd,SSH,53,success,Low,Germany,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000658,2026-06-11 11:21:11,10.0.0.8,192.168.1.101,DB01,root,SID-987573,login,systemd-resolved,UDP,8080,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000305,2026-06-11 11:16:30,10.0.0.5,192.168.1.101,WEB01,admin,SID-769989,dns_query,systemd-resolved,SSH,53,failed,Low,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000262,2026-06-11 10:42:02,192.168.1.20,192.168.1.101,WEB02,root,SID-916053,dns_query,apache2,SSH,8080,failed,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000766,2026-06-11 09:06:30,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000558,2026-06-11 15:55:43,192.168.1.20,192.168.1.101,WEB01,service_account,SID-852161,http_request,sshd,HTTP,22,success,Low,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000901,2026-06-11 11:03:20,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-993258,http_request,apache2,HTTPS,443,blocked,Medium,Netherlands,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000650,2026-06-11 09:56:33,192.168.1.10,10.0.0.10,DB01,service_account,SID-554868,login,systemd-resolved,HTTP,53,success,Low,Brazil,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000049,2026-06-11 17:23:53,192.168.1.10,192.168.1.101,WEB02,guest,SID-406629,ssh,sshd,SSH,443,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000141,2026-06-11 19:47:06,10.0.0.5,192.168.1.101,DB01,admin,SID-599471,ssh,systemd-resolved,HTTP,80,success,Low,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000148,2026-06-11 10:26:24,10.0.0.5,192.168.1.101,WEB01,jhonatan,SID-808680,http_request,sshd,UDP,80,success,Low,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000467,2026-06-11 08:06:05,10.0.0.5,192.168.1.101,WEB02,jhonatan,SID-202493,login,apache2,UDP,8080,failed,Low,Brazil,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000489,2026-06-11 08:27:44,10.0.0.5,192.168.1.101,WEB01,guest,SID-373973,dns_query,systemd-resolved,SSH,53,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000705,2026-06-11 09:00:24,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000199,2026-06-11 10:40:51,192.168.1.10,192.168.1.100,DB01,service_account,SID-393104,dns_query,sshd,TCP,443,success,Medium,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000066,2026-06-11 15:41:53,192.168.1.10,192.168.1.101,WEB02,admin,SID-230563,login,apache2,HTTPS,80,success,Low,Germany,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000164,2026-06-11 15:57:40,192.168.1.10,10.0.0.10,AUTH01,service_account,SID-526618,login,sshd,HTTP,22,success,Low,Germany,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000552,2026-06-11 09:18:50,192.168.1.20,192.168.1.100,AUTH01,admin,SID-742138,ssh,nginx,HTTP,443,success,Low,United States,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000188,2026-06-11 19:03:07,10.0.0.8,10.0.0.10,FW01,root,SID-615319,http_request,sshd,SSH,8080,success,Low,Brazil,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000778,2026-06-11 09:07:42,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000371,2026-06-11 14:45:13,10.0.0.8,10.0.0.10,AUTH01,root,SID-234622,ssh,sshd,HTTP,53,success,Medium,Brazil,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000135,2026-06-11 16:32:45,10.0.0.5,10.0.0.10,AUTH01,admin,SID-698542,login,systemd-resolved,UDP,8080,failed,Medium,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000408,2026-06-11 19:07:33,10.0.0.5,192.168.1.100,WEB01,root,SID-935165,dns_query,apache2,TCP,8080,success,Low,Germany,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000955,2026-06-11 12:24:00,91.240.118.172,192.168.1.100,AUTH01,admin,SID-483981,suspicious_login,sshd,SSH,22,failed,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000084,2026-06-11 20:00:51,192.168.1.10,10.0.0.10,WEB02,admin,SID-506699,login,systemd-resolved,SSH,53,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000031,2026-06-11 08:04:26,192.168.1.20,192.168.1.100,FW01,service_account,SID-882642,http_request,systemd-resolved,SSH,22,failed,Medium,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000238,2026-06-11 14:07:51,10.0.0.5,10.0.0.10,FW01,guest,SID-386082,login,systemd-resolved,TCP,80,success,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000676,2026-06-11 13:19:23,10.0.0.5,10.0.0.10,AUTH01,analyst,SID-493695,dns_query,sshd,HTTP,80,success,Low,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000250,2026-06-11 13:04:12,10.0.0.8,192.168.1.100,AUTH01,admin,SID-845345,ssh,apache2,HTTPS,80,success,Low,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000011,2026-06-11 14:49:03,10.0.0.5,192.168.1.100,DB01,guest,SID-535370,http_request,nginx,HTTP,8080,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000596,2026-06-11 16:12:53,192.168.1.15,192.168.1.101,WEB02,guest,SID-970310,dns_query,sshd,TCP,80,success,Medium,United States,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000047,2026-06-11 12:42:20,10.0.0.8,10.0.0.10,DB01,admin,SID-199486,http_request,apache2,TCP,8080,success,Medium,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000918,2026-06-11 11:06:10,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-808056,http_request,nginx,HTTP,443,failed,High,Netherlands,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000915,2026-06-11 11:05:40,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-601332,http_request,nginx,HTTP,443,failed,High,Russia,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000817,2026-06-11 10:01:04,91.240.118.172,10.0.0.10,WEB01,unknown,SID-334160,port_scan,firewall,TCP,445,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000190,2026-06-11 17:48:33,10.0.0.5,192.168.1.100,AUTH01,service_account,SID-536056,dns_query,apache2,HTTP,53,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000931,2026-06-11 12:00:00,45.155.205.233,192.168.1.100,AUTH01,admin,SID-442654,suspicious_login,sshd,SSH,22,success,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000420,2026-06-11 14:55:32,192.168.1.20,192.168.1.101,WEB02,admin,SID-840040,login,sshd,HTTP,443,failed,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000131,2026-06-11 19:18:41,192.168.1.15,192.168.1.101,AUTH01,service_account,SID-437177,http_request,apache2,HTTP,443,success,Low,Brazil,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000783,2026-06-11 09:08:12,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000687,2026-06-11 13:33:04,192.168.1.10,192.168.1.100,FW01,root,SID-400076,login,nginx,HTTPS,8080,success,Low,Germany,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000092,2026-06-11 18:12:57,192.168.1.15,192.168.1.101,WEB02,root,SID-795741,login,sshd,UDP,80,failed,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000719,2026-06-11 09:01:48,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000653,2026-06-11 18:00:10,10.0.0.8,10.0.0.10,WEB02,service_account,SID-827830,http_request,systemd-resolved,HTTPS,443,success,Low,Germany,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000312,2026-06-11 14:37:31,192.168.1.20,10.0.0.10,FW01,root,SID-974081,http_request,systemd-resolved,SSH,80,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000282,2026-06-11 13:16:10,192.168.1.15,192.168.1.100,DB01,guest,SID-730590,http_request,systemd-resolved,HTTPS,443,success,Medium,Brazil,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000114,2026-06-11 16:58:12,192.168.1.10,192.168.1.101,WEB01,guest,SID-431881,http_request,sshd,UDP,22,failed,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000017,2026-06-11 17:01:26,192.168.1.15,192.168.1.101,DB01,root,SID-166282,login,apache2,HTTP,53,success,Low,Germany,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000497,2026-06-11 11:19:53,192.168.1.20,192.168.1.100,WEB01,admin,SID-977547,http_request,systemd-resolved,UDP,443,success,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000244,2026-06-11 09:21:05,10.0.0.5,192.168.1.101,WEB02,jhonatan,SID-216268,ssh,systemd-resolved,UDP,80,success,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000542,2026-06-11 14:47:45,10.0.0.8,10.0.0.10,WEB01,admin,SID-934856,http_request,systemd-resolved,UDP,22,success,Low,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000276,2026-06-11 11:29:12,10.0.0.8,192.168.1.101,AUTH01,root,SID-956814,ssh,nginx,UDP,8080,success,Low,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000099,2026-06-11 10:01:48,10.0.0.5,192.168.1.100,WEB02,admin,SID-687483,ssh,apache2,HTTP,443,success,Low,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000396,2026-06-11 19:46:14,192.168.1.15,192.168.1.100,WEB01,admin,SID-306357,http_request,apache2,SSH,8080,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000934,2026-06-11 12:03:00,185.220.101.45,10.0.0.10,WEB01,root,SID-628934,suspicious_login,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000377,2026-06-11 10:30:26,10.0.0.8,10.0.0.10,DB01,service_account,SID-516793,ssh,sshd,UDP,8080,success,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000609,2026-06-11 19:34:09,192.168.1.10,192.168.1.101,WEB02,service_account,SID-373659,http_request,systemd-resolved,HTTP,53,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000879,2026-06-11 10:05:12,91.240.118.172,10.0.0.10,DB01,unknown,SID-688999,port_scan,firewall,TCP,443,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000386,2026-06-11 19:00:53,192.168.1.15,192.168.1.100,FW01,admin,SID-190088,dns_query,apache2,HTTPS,443,failed,Low,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000436,2026-06-11 19:26:47,10.0.0.5,192.168.1.101,AUTH01,service_account,SID-350483,dns_query,nginx,HTTP,443,success,Low,United States,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000187,2026-06-11 09:42:07,192.168.1.20,10.0.0.10,FW01,analyst,SID-494254,http_request,sshd,TCP,80,success,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000390,2026-06-11 10:36:29,192.168.1.20,192.168.1.100,DB01,service_account,SID-492946,http_request,sshd,UDP,80,success,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000748,2026-06-11 09:04:42,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000330,2026-06-11 13:43:03,192.168.1.15,192.168.1.101,AUTH01,service_account,SID-798658,http_request,systemd-resolved,UDP,22,failed,Medium,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000531,2026-06-11 15:01:46,10.0.0.8,192.168.1.101,WEB02,service_account,SID-565976,ssh,systemd-resolved,UDP,80,success,Low,Germany,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000384,2026-06-11 14:27:42,192.168.1.15,192.168.1.101,DB01,admin,SID-977800,ssh,nginx,HTTP,53,success,Low,Germany,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000103,2026-06-11 09:43:24,10.0.0.8,192.168.1.100,DB01,service_account,SID-505954,http_request,sshd,SSH,53,success,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000936,2026-06-11 12:05:00,45.155.205.233,192.168.1.100,AUTH01,root,SID-438597,suspicious_login,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000673,2026-06-11 11:10:05,10.0.0.5,192.168.1.101,FW01,analyst,SID-406306,ssh,nginx,HTTP,8080,success,Medium,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000632,2026-06-11 19:18:58,10.0.0.5,192.168.1.100,FW01,root,SID-634738,ssh,systemd-resolved,TCP,8080,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000389,2026-06-11 14:01:24,10.0.0.8,192.168.1.100,AUTH01,analyst,SID-545139,login,systemd-resolved,HTTPS,53,success,Medium,Germany,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000560,2026-06-11 08:15:58,10.0.0.8,10.0.0.10,AUTH01,analyst,SID-720511,ssh,nginx,HTTP,22,success,Low,Brazil,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000352,2026-06-11 11:06:06,192.168.1.10,192.168.1.100,DB01,admin,SID-496026,login,apache2,TCP,80,success,Medium,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000949,2026-06-11 12:18:00,185.220.101.45,192.168.1.101,WEB01,admin,SID-609409,suspicious_login,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000321,2026-06-11 08:21:15,192.168.1.15,192.168.1.100,WEB01,service_account,SID-434749,dns_query,sshd,HTTP,53,success,Low,Germany,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000180,2026-06-11 09:09:33,192.168.1.15,192.168.1.100,WEB02,admin,SID-304550,dns_query,sshd,HTTPS,8080,success,Low,United States,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000641,2026-06-11 15:12:21,10.0.0.5,10.0.0.10,FW01,root,SID-497292,ssh,nginx,TCP,80,success,Medium,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000549,2026-06-11 18:34:06,192.168.1.10,192.168.1.100,DB01,admin,SID-757440,login,nginx,UDP,22,failed,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000618,2026-06-11 15:47:34,192.168.1.15,10.0.0.10,WEB01,admin,SID-203568,login,apache2,HTTPS,22,success,Low,United States,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000030,2026-06-11 18:25:48,192.168.1.15,192.168.1.101,AUTH01,jhonatan,SID-382715,dns_query,nginx,HTTP,80,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000731,2026-06-11 09:03:00,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000501,2026-06-11 13:07:13,10.0.0.8,192.168.1.100,WEB01,admin,SID-936332,ssh,systemd-resolved,UDP,80,failed,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000281,2026-06-11 14:25:46,192.168.1.10,10.0.0.10,FW01,jhonatan,SID-237799,ssh,nginx,TCP,53,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000233,2026-06-11 19:28:26,10.0.0.5,192.168.1.100,AUTH01,root,SID-283150,ssh,nginx,HTTPS,8080,success,Low,Brazil,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000218,2026-06-11 14:23:48,192.168.1.20,192.168.1.100,FW01,service_account,SID-607530,login,nginx,TCP,443,failed,Medium,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000771,2026-06-11 09:07:00,91.240.118.172,10.0.0.10,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000067,2026-06-11 13:03:01,192.168.1.10,192.168.1.101,FW01,admin,SID-582336,http_request,nginx,HTTPS,443,success,Low,Germany,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000225,2026-06-11 15:46:43,10.0.0.5,192.168.1.100,WEB01,analyst,SID-592231,http_request,systemd-resolved,HTTPS,53,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000167,2026-06-11 19:28:37,192.168.1.10,192.168.1.101,DB01,jhonatan,SID-745590,http_request,sshd,SSH,443,failed,Medium,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000270,2026-06-11 14:21:44,10.0.0.5,10.0.0.10,DB01,service_account,SID-841562,http_request,systemd-resolved,HTTPS,22,success,Low,Germany,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000462,2026-06-11 12:35:46,10.0.0.5,10.0.0.10,DB01,root,SID-658694,login,sshd,TCP,22,success,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000935,2026-06-11 12:04:00,203.0.113.10,192.168.1.101,AUTH01,admin,SID-930993,suspicious_login,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000520,2026-06-11 19:05:48,192.168.1.20,192.168.1.101,AUTH01,jhonatan,SID-381436,http_request,systemd-resolved,SSH,443,success,Low,United States,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000822,2026-06-11 10:01:24,91.240.118.172,192.168.1.101,DB01,unknown,SID-602848,port_scan,firewall,TCP,25,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000387,2026-06-11 12:32:10,10.0.0.5,192.168.1.101,DB01,admin,SID-665234,http_request,apache2,HTTPS,53,failed,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000450,2026-06-11 19:12:04,10.0.0.8,192.168.1.101,FW01,admin,SID-266118,login,nginx,UDP,8080,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000035,2026-06-11 17:40:18,192.168.1.10,192.168.1.101,AUTH01,admin,SID-116786,http_request,nginx,TCP,443,success,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000158,2026-06-11 13:17:56,192.168.1.15,10.0.0.10,WEB01,analyst,SID-520641,ssh,apache2,UDP,8080,success,Low,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000512,2026-06-11 15:56:55,10.0.0.8,10.0.0.10,WEB01,analyst,SID-821928,dns_query,nginx,HTTPS,22,success,Medium,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000524,2026-06-11 16:32:50,192.168.1.15,192.168.1.101,FW01,service_account,SID-765252,login,systemd-resolved,HTTP,8080,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000534,2026-06-11 19:46:41,192.168.1.20,192.168.1.100,WEB01,jhonatan,SID-651592,login,apache2,HTTP,80,success,Medium,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000610,2026-06-11 14:55:21,10.0.0.8,192.168.1.100,WEB02,guest,SID-573377,dns_query,systemd-resolved,UDP,443,success,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000355,2026-06-11 18:59:23,192.168.1.15,192.168.1.100,WEB01,service_account,SID-266343,ssh,sshd,UDP,8080,success,Low,Germany,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000087,2026-06-11 17:58:06,192.168.1.10,192.168.1.101,FW01,analyst,SID-879907,http_request,apache2,HTTP,53,success,Low,United States,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000175,2026-06-11 11:24:19,192.168.1.20,192.168.1.100,FW01,root,SID-380301,http_request,sshd,HTTPS,443,failed,Medium,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000722,2026-06-11 09:02:06,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000052,2026-06-11 19:18:21,192.168.1.15,10.0.0.10,WEB02,guest,SID-641695,dns_query,sshd,SSH,443,success,Medium,Brazil,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000296,2026-06-11 19:54:58,10.0.0.8,10.0.0.10,AUTH01,guest,SID-758416,dns_query,apache2,HTTPS,53,success,Medium,Brazil,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000868,2026-06-11 10:04:28,91.240.118.172,192.168.1.101,DB01,unknown,SID-172548,port_scan,firewall,TCP,80,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000476,2026-06-11 17:59:08,10.0.0.5,192.168.1.100,WEB02,analyst,SID-289744,login,sshd,SSH,443,success,Low,Brazil,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000836,2026-06-11 10:02:20,91.240.118.172,10.0.0.10,WEB02,unknown,SID-527852,port_scan,firewall,TCP,53,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000884,2026-06-11 11:00:30,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-876221,http_request,nginx,HTTPS,80,blocked,High,Russia,Mozilla/5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000283,2026-06-11 14:22:32,192.168.1.20,192.168.1.100,WEB02,root,SID-934631,login,sshd,TCP,22,success,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000071,2026-06-11 17:36:12,192.168.1.10,10.0.0.10,FW01,service_account,SID-473773,ssh,systemd-resolved,UDP,22,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000129,2026-06-11 16:51:51,10.0.0.8,10.0.0.10,AUTH01,service_account,SID-107622,ssh,apache2,HTTP,443,success,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000138,2026-06-11 13:50:11,10.0.0.8,192.168.1.101,DB01,jhonatan,SID-108301,http_request,sshd,HTTP,53,success,Low,Brazil,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000559,2026-06-11 15:32:39,192.168.1.10,192.168.1.100,WEB01,jhonatan,SID-118183,http_request,apache2,SSH,53,failed,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000880,2026-06-11 10:05:16,91.240.118.172,192.168.1.100,WEB01,unknown,SID-478486,port_scan,firewall,TCP,3389,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000662,2026-06-11 15:44:55,192.168.1.15,10.0.0.10,AUTH01,root,SID-951129,ssh,nginx,HTTP,53,success,Medium,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000875,2026-06-11 10:04:56,91.240.118.172,192.168.1.101,DB01,unknown,SID-773536,port_scan,firewall,TCP,3306,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000150,2026-06-11 09:06:45,10.0.0.8,192.168.1.100,AUTH01,guest,SID-889612,ssh,systemd-resolved,HTTP,80,success,Medium,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000726,2026-06-11 09:02:30,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000878,2026-06-11 10:05:08,91.240.118.172,10.0.0.10,DB01,unknown,SID-689832,port_scan,firewall,TCP,23,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000445,2026-06-11 10:16:15,192.168.1.20,10.0.0.10,AUTH01,root,SID-227622,dns_query,apache2,HTTP,8080,success,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000392,2026-06-11 08:35:09,192.168.1.10,192.168.1.101,DB01,jhonatan,SID-871609,http_request,systemd-resolved,UDP,80,failed,Medium,United States,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000136,2026-06-11 09:33:53,192.168.1.15,10.0.0.10,DB01,jhonatan,SID-800809,dns_query,systemd-resolved,TCP,8080,failed,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000498,2026-06-11 09:32:25,10.0.0.5,10.0.0.10,AUTH01,analyst,SID-455077,dns_query,nginx,TCP,53,success,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000966,2026-06-11 13:00:10,185.220.101.45,10.0.0.10,FW01,unknown,SID-107492,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000623,2026-06-11 19:59:16,192.168.1.10,192.168.1.101,WEB02,analyst,SID-427603,login,systemd-resolved,HTTP,53,success,Medium,United States,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000068,2026-06-11 16:44:16,192.168.1.10,192.168.1.100,WEB02,root,SID-719586,login,nginx,HTTP,8080,success,Low,Brazil,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000494,2026-06-11 12:25:19,10.0.0.5,192.168.1.101,AUTH01,guest,SID-516853,http_request,apache2,HTTP,80,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000987,2026-06-11 13:00:52,185.220.101.45,10.0.0.10,FW01,unknown,SID-357680,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000974,2026-06-11 13:00:26,185.220.101.45,192.168.1.101,FW01,unknown,SID-748674,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000683,2026-06-11 17:21:00,192.168.1.10,10.0.0.10,WEB01,jhonatan,SID-428294,ssh,sshd,HTTPS,443,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000423,2026-06-11 17:52:14,192.168.1.10,192.168.1.100,DB01,analyst,SID-604759,ssh,sshd,SSH,80,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000422,2026-06-11 19:01:32,10.0.0.5,192.168.1.100,DB01,admin,SID-289859,login,sshd,HTTP,22,failed,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000555,2026-06-11 14:34:21,192.168.1.10,192.168.1.100,DB01,analyst,SID-193028,login,apache2,HTTPS,22,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000557,2026-06-11 16:45:54,192.168.1.10,10.0.0.10,DB01,analyst,SID-536476,ssh,nginx,SSH,443,success,Low,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000046,2026-06-11 17:55:08,10.0.0.8,10.0.0.10,DB01,analyst,SID-180190,dns_query,sshd,HTTPS,8080,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000025,2026-06-11 10:46:47,192.168.1.15,10.0.0.10,WEB02,jhonatan,SID-433429,ssh,systemd-resolved,HTTP,22,success,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000191,2026-06-11 14:30:27,192.168.1.15,10.0.0.10,DB01,root,SID-522584,login,systemd-resolved,TCP,22,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000416,2026-06-11 12:23:51,192.168.1.20,10.0.0.10,DB01,guest,SID-552617,http_request,apache2,SSH,80,success,Medium,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000906,2026-06-11 11:04:10,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-575468,http_request,nginx,HTTPS,443,failed,Medium,Russia,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000735,2026-06-11 09:03:24,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000794,2026-06-11 09:09:18,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000556,2026-06-11 13:46:07,192.168.1.15,192.168.1.101,WEB01,root,SID-232184,login,sshd,SSH,53,success,Medium,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000525,2026-06-11 16:59:56,192.168.1.10,10.0.0.10,DB01,guest,SID-645714,ssh,apache2,HTTP,8080,failed,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000807,2026-06-11 10:00:24,91.240.118.172,192.168.1.101,DB01,unknown,SID-325101,port_scan,firewall,TCP,3306,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000060,2026-06-11 10:14:35,192.168.1.15,192.168.1.101,AUTH01,jhonatan,SID-645550,http_request,apache2,SSH,22,success,Low,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000630,2026-06-11 17:16:08,192.168.1.10,10.0.0.10,WEB02,jhonatan,SID-410072,http_request,apache2,HTTPS,80,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000957,2026-06-11 12:26:00,45.155.205.233,192.168.1.100,WEB01,root,SID-870192,suspicious_login,sshd,SSH,22,failed,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000569,2026-06-11 18:41:51,192.168.1.10,192.168.1.101,DB01,guest,SID-585747,ssh,sshd,UDP,22,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000715,2026-06-11 09:01:24,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000751,2026-06-11 09:05:00,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000926,2026-06-11 11:07:30,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-141902,http_request,apache2,HTTP,80,blocked,Medium,Russia,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000257,2026-06-11 12:07:00,192.168.1.15,10.0.0.10,WEB01,root,SID-521956,http_request,nginx,SSH,53,success,Low,United States,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000461,2026-06-11 15:05:40,192.168.1.20,10.0.0.10,DB01,service_account,SID-224520,http_request,systemd-resolved,UDP,80,success,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000729,2026-06-11 09:02:48,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000854,2026-06-11 10:03:32,91.240.118.172,192.168.1.101,DB01,unknown,SID-623811,port_scan,firewall,TCP,23,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000142,2026-06-11 19:01:12,192.168.1.10,192.168.1.101,AUTH01,guest,SID-754671,dns_query,systemd-resolved,HTTPS,8080,failed,Medium,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000842,2026-06-11 10:02:44,91.240.118.172,192.168.1.100,WEB01,unknown,SID-924405,port_scan,firewall,TCP,25,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000442,2026-06-11 12:09:54,192.168.1.10,192.168.1.100,AUTH01,analyst,SID-781080,ssh,sshd,SSH,80,success,Low,Brazil,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000102,2026-06-11 17:07:41,10.0.0.5,192.168.1.100,FW01,root,SID-482767,http_request,apache2,SSH,8080,success,Low,Germany,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000359,2026-06-11 19:23:49,192.168.1.20,192.168.1.101,WEB01,guest,SID-686550,login,nginx,UDP,8080,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000192,2026-06-11 19:22:55,192.168.1.15,192.168.1.100,WEB01,service_account,SID-802776,http_request,systemd-resolved,UDP,80,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000978,2026-06-11 13:00:34,185.220.101.45,192.168.1.100,FW01,unknown,SID-132065,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000561,2026-06-11 12:45:28,192.168.1.15,10.0.0.10,DB01,service_account,SID-930119,http_request,apache2,HTTPS,443,failed,Low,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000695,2026-06-11 13:42:13,192.168.1.15,192.168.1.100,AUTH01,service_account,SID-656890,login,sshd,HTTP,80,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000214,2026-06-11 12:19:32,10.0.0.8,192.168.1.101,FW01,root,SID-940551,login,sshd,UDP,22,success,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000254,2026-06-11 19:43:31,192.168.1.10,192.168.1.100,WEB01,analyst,SID-607837,login,apache2,TCP,22,success,Low,United States,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000110,2026-06-11 12:00:58,192.168.1.15,10.0.0.10,WEB01,service_account,SID-287396,http_request,nginx,HTTP,443,success,Low,Brazil,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000571,2026-06-11 14:27:10,10.0.0.8,192.168.1.101,DB01,admin,SID-115492,dns_query,apache2,UDP,443,success,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000721,2026-06-11 09:02:00,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000155,2026-06-11 08:14:18,192.168.1.20,10.0.0.10,WEB01,service_account,SID-617203,ssh,nginx,HTTP,80,success,Medium,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000378,2026-06-11 10:12:12,192.168.1.20,10.0.0.10,WEB01,guest,SID-275794,ssh,sshd,UDP,443,success,Low,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000001,2026-06-11 12:00:42,10.0.0.5,192.168.1.100,WEB01,analyst,SID-891116,login,systemd-resolved,UDP,80,success,Low,United States,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000265,2026-06-11 08:36:26,192.168.1.10,192.168.1.100,AUTH01,guest,SID-622216,ssh,systemd-resolved,TCP,22,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000948,2026-06-11 12:17:00,185.220.101.45,192.168.1.100,AUTH01,root,SID-100848,suspicious_login,sshd,SSH,22,success,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000863,2026-06-11 10:04:08,91.240.118.172,10.0.0.10,WEB02,unknown,SID-632078,port_scan,firewall,TCP,8080,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000474,2026-06-11 14:41:27,192.168.1.15,10.0.0.10,DB01,admin,SID-854001,login,apache2,TCP,443,success,Low,Germany,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000483,2026-06-11 12:29:44,192.168.1.10,192.168.1.101,WEB02,admin,SID-703839,dns_query,nginx,HTTPS,53,success,Medium,United States,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000717,2026-06-11 09:01:36,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000278,2026-06-11 15:44:58,192.168.1.15,192.168.1.100,WEB02,analyst,SID-363399,dns_query,nginx,TCP,8080,success,Low,Brazil,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000111,2026-06-11 16:31:42,192.168.1.15,192.168.1.101,AUTH01,guest,SID-690264,login,sshd,UDP,8080,success,Low,Germany,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000789,2026-06-11 09:08:48,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000983,2026-06-11 13:00:44,185.220.101.45,192.168.1.100,FW01,unknown,SID-427415,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000369,2026-06-11 10:19:33,192.168.1.15,192.168.1.101,WEB01,guest,SID-539714,login,apache2,HTTP,8080,success,Medium,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000831,2026-06-11 10:02:00,91.240.118.172,192.168.1.101,DB01,unknown,SID-332826,port_scan,firewall,TCP,8080,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000075,2026-06-11 08:35:32,192.168.1.15,10.0.0.10,AUTH01,analyst,SID-204107,dns_query,sshd,HTTPS,53,failed,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000689,2026-06-11 19:34:38,10.0.0.5,192.168.1.100,DB01,guest,SID-486026,login,systemd-resolved,SSH,8080,failed,Low,Germany,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000888,2026-06-11 11:01:10,45.155.205.233,10.0.0.10,WEB02,anonymous,SID-590588,http_request,nginx,HTTP,443,blocked,Medium,Russia,curl/8.5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000707,2026-06-11 09:00:36,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000127,2026-06-11 16:06:01,10.0.0.5,10.0.0.10,AUTH01,service_account,SID-302351,login,nginx,UDP,53,success,Medium,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000969,2026-06-11 13:00:16,185.220.101.45,192.168.1.100,FW01,unknown,SID-332720,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000612,2026-06-11 08:06:47,10.0.0.5,192.168.1.101,DB01,jhonatan,SID-623753,login,sshd,HTTP,80,success,Low,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000890,2026-06-11 11:01:30,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-474512,http_request,nginx,HTTP,80,blocked,Medium,Netherlands,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000946,2026-06-11 12:15:00,45.155.205.233,192.168.1.101,AUTH01,admin,SID-352358,suspicious_login,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000862,2026-06-11 10:04:04,91.240.118.172,10.0.0.10,DB01,unknown,SID-444639,port_scan,firewall,TCP,22,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000510,2026-06-11 13:06:30,10.0.0.8,192.168.1.100,FW01,analyst,SID-965748,ssh,systemd-resolved,HTTP,443,success,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000963,2026-06-11 13:00:04,185.220.101.45,10.0.0.10,FW01,unknown,SID-777503,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000801,2026-06-11 10:00:00,91.240.118.172,192.168.1.100,WEB02,unknown,SID-454677,port_scan,firewall,TCP,25,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000215,2026-06-11 16:36:07,192.168.1.15,10.0.0.10,AUTH01,root,SID-802953,dns_query,systemd-resolved,TCP,8080,success,Low,Germany,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000716,2026-06-11 09:01:30,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000367,2026-06-11 15:10:14,10.0.0.5,192.168.1.100,AUTH01,service_account,SID-181893,login,apache2,HTTPS,53,success,Medium,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000889,2026-06-11 11:01:20,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-767849,http_request,nginx,HTTPS,443,blocked,High,Netherlands,curl/8.5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000554,2026-06-11 15:06:06,10.0.0.8,192.168.1.101,FW01,service_account,SID-921606,ssh,systemd-resolved,SSH,80,success,Low,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000006,2026-06-11 19:31:09,192.168.1.20,192.168.1.100,WEB02,analyst,SID-432435,http_request,sshd,HTTPS,53,success,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000938,2026-06-11 12:07:00,91.240.118.172,10.0.0.10,WEB01,root,SID-920304,suspicious_login,sshd,SSH,22,failed,Critical,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000385,2026-06-11 08:25:35,192.168.1.20,192.168.1.101,WEB01,guest,SID-431609,login,apache2,HTTP,8080,failed,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000037,2026-06-11 13:41:55,10.0.0.8,10.0.0.10,WEB02,root,SID-843860,http_request,apache2,TCP,22,success,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000470,2026-06-11 10:12:05,192.168.1.15,192.168.1.100,FW01,root,SID-936546,dns_query,nginx,HTTP,22,failed,Low,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000629,2026-06-11 08:26:21,192.168.1.20,10.0.0.10,WEB02,analyst,SID-355439,ssh,sshd,UDP,80,success,Medium,Brazil,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000670,2026-06-11 15:59:02,10.0.0.8,192.168.1.100,WEB01,root,SID-640236,http_request,systemd-resolved,HTTP,80,success,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000523,2026-06-11 17:13:15,192.168.1.15,10.0.0.10,FW01,analyst,SID-819976,login,apache2,HTTPS,8080,success,Low,United States,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000668,2026-06-11 18:24:41,192.168.1.20,10.0.0.10,DB01,admin,SID-605725,login,nginx,UDP,8080,failed,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000679,2026-06-11 09:23:13,192.168.1.20,10.0.0.10,WEB01,jhonatan,SID-533235,dns_query,sshd,HTTPS,22,success,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000444,2026-06-11 18:17:04,10.0.0.5,192.168.1.101,FW01,analyst,SID-734273,http_request,sshd,TCP,80,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000917,2026-06-11 11:06:00,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-906108,http_request,nginx,HTTP,80,blocked,High,Russia,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000568,2026-06-11 12:36:21,10.0.0.5,10.0.0.10,DB01,service_account,SID-126166,login,systemd-resolved,UDP,443,success,Low,United States,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000472,2026-06-11 11:30:37,10.0.0.5,10.0.0.10,AUTH01,guest,SID-494097,http_request,sshd,UDP,8080,success,Low,Brazil,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000343,2026-06-11 08:12:03,10.0.0.8,192.168.1.100,WEB01,service_account,SID-992912,ssh,apache2,HTTP,22,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000652,2026-06-11 09:15:49,192.168.1.10,10.0.0.10,DB01,root,SID-655791,dns_query,systemd-resolved,TCP,8080,success,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000743,2026-06-11 09:04:12,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000271,2026-06-11 13:21:12,10.0.0.5,10.0.0.10,AUTH01,guest,SID-450383,login,apache2,HTTP,22,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000327,2026-06-11 19:10:28,192.168.1.15,192.168.1.100,WEB02,analyst,SID-753270,dns_query,nginx,TCP,80,success,Medium,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000897,2026-06-11 11:02:40,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-326598,http_request,nginx,HTTP,80,blocked,High,China,Mozilla/5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000724,2026-06-11 09:02:18,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000356,2026-06-11 11:22:34,192.168.1.15,192.168.1.100,DB01,admin,SID-513055,ssh,apache2,UDP,443,success,Medium,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000767,2026-06-11 09:06:36,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000095,2026-06-11 14:43:30,10.0.0.5,192.168.1.101,FW01,service_account,SID-278568,ssh,sshd,UDP,53,success,Low,United States,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000896,2026-06-11 11:02:30,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-459543,http_request,apache2,HTTP,443,blocked,High,China,curl/8.5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000773,2026-06-11 09:07:12,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000096,2026-06-11 11:27:13,192.168.1.10,192.168.1.100,FW01,guest,SID-158132,ssh,systemd-resolved,TCP,8080,success,Low,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000329,2026-06-11 15:26:22,192.168.1.20,192.168.1.100,WEB02,root,SID-870830,dns_query,systemd-resolved,HTTPS,8080,success,Low,Brazil,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000821,2026-06-11 10:01:20,91.240.118.172,192.168.1.100,WEB01,unknown,SID-356744,port_scan,firewall,TCP,21,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000900,2026-06-11 11:03:10,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-432956,http_request,nginx,HTTPS,80,blocked,Medium,China,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000058,2026-06-11 13:03:43,192.168.1.20,192.168.1.100,WEB02,guest,SID-855933,ssh,nginx,HTTPS,22,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000816,2026-06-11 10:01:00,91.240.118.172,192.168.1.100,WEB01,unknown,SID-910619,port_scan,firewall,TCP,3306,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000981,2026-06-11 13:00:40,185.220.101.45,10.0.0.10,FW01,unknown,SID-329776,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000985,2026-06-11 13:00:48,185.220.101.45,192.168.1.100,FW01,unknown,SID-900021,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000517,2026-06-11 11:55:06,192.168.1.10,10.0.0.10,WEB02,analyst,SID-767939,http_request,sshd,TCP,443,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000362,2026-06-11 08:21:24,192.168.1.20,192.168.1.101,WEB01,jhonatan,SID-517893,dns_query,systemd-resolved,HTTP,443,failed,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000516,2026-06-11 11:13:59,192.168.1.15,10.0.0.10,DB01,root,SID-524251,http_request,sshd,SSH,443,success,Low,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000256,2026-06-11 18:42:26,192.168.1.15,192.168.1.100,DB01,jhonatan,SID-280941,dns_query,nginx,HTTP,80,success,Medium,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000797,2026-06-11 09:09:36,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000402,2026-06-11 10:37:30,192.168.1.10,192.168.1.100,AUTH01,root,SID-445883,dns_query,nginx,UDP,80,success,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000808,2026-06-11 10:00:28,91.240.118.172,10.0.0.10,WEB02,unknown,SID-869637,port_scan,firewall,TCP,8080,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000600,2026-06-11 11:34:57,192.168.1.20,192.168.1.100,WEB01,jhonatan,SID-628214,http_request,sshd,SSH,8080,success,Low,Germany,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000634,2026-06-11 10:09:34,192.168.1.20,10.0.0.10,FW01,analyst,SID-550490,ssh,nginx,HTTP,22,failed,Low,United States,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000704,2026-06-11 09:00:18,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000086,2026-06-11 09:52:13,10.0.0.8,10.0.0.10,WEB01,guest,SID-434796,dns_query,nginx,SSH,22,success,Low,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000231,2026-06-11 08:55:23,192.168.1.20,10.0.0.10,WEB01,analyst,SID-288673,ssh,sshd,HTTP,8080,failed,Low,Brazil,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000447,2026-06-11 11:28:59,192.168.1.15,192.168.1.100,DB01,admin,SID-811851,ssh,nginx,UDP,443,success,Low,Brazil,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000228,2026-06-11 14:36:14,10.0.0.5,192.168.1.100,WEB02,analyst,SID-992880,ssh,apache2,TCP,22,success,Low,Germany,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000397,2026-06-11 08:01:28,192.168.1.20,10.0.0.10,WEB01,analyst,SID-268974,http_request,apache2,HTTPS,53,success,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000185,2026-06-11 13:04:19,192.168.1.10,192.168.1.101,WEB02,guest,SID-460215,ssh,apache2,HTTPS,80,failed,Low,United States,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000997,2026-06-11 13:01:12,185.220.101.45,192.168.1.101,FW01,unknown,SID-896972,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000813,2026-06-11 10:00:48,91.240.118.172,10.0.0.10,WEB02,unknown,SID-225293,port_scan,firewall,TCP,443,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000790,2026-06-11 09:08:54,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000349,2026-06-11 12:55:15,192.168.1.20,192.168.1.101,WEB01,guest,SID-594228,login,sshd,TCP,80,success,Low,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000515,2026-06-11 16:46:13,192.168.1.10,192.168.1.100,FW01,guest,SID-110043,http_request,nginx,SSH,53,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000353,2026-06-11 14:48:19,10.0.0.5,192.168.1.100,AUTH01,jhonatan,SID-193704,login,sshd,UDP,22,success,Low,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000615,2026-06-11 13:03:01,192.168.1.10,192.168.1.100,DB01,guest,SID-425898,login,sshd,HTTPS,443,success,Low,Germany,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000323,2026-06-11 08:00:23,192.168.1.15,192.168.1.101,DB01,admin,SID-222042,dns_query,nginx,HTTP,80,failed,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000201,2026-06-11 12:18:55,192.168.1.15,192.168.1.100,AUTH01,jhonatan,SID-319298,login,sshd,TCP,22,failed,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000163,2026-06-11 09:17:50,192.168.1.15,10.0.0.10,WEB01,guest,SID-836307,dns_query,systemd-resolved,HTTP,22,failed,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000133,2026-06-11 19:24:14,10.0.0.5,192.168.1.101,FW01,service_account,SID-694119,ssh,nginx,HTTP,80,failed,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000307,2026-06-11 11:11:01,192.168.1.15,192.168.1.101,WEB01,root,SID-984161,dns_query,sshd,HTTP,53,success,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000083,2026-06-11 18:16:59,192.168.1.10,10.0.0.10,WEB01,analyst,SID-300958,http_request,systemd-resolved,TCP,443,failed,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000206,2026-06-11 12:20:24,10.0.0.5,192.168.1.100,WEB02,admin,SID-271823,dns_query,sshd,UDP,443,success,Low,Brazil,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000488,2026-06-11 14:19:58,192.168.1.20,10.0.0.10,DB01,jhonatan,SID-520346,dns_query,systemd-resolved,TCP,443,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000605,2026-06-11 13:14:08,10.0.0.8,192.168.1.100,WEB01,analyst,SID-731847,http_request,sshd,HTTP,443,success,Medium,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000482,2026-06-11 09:01:10,192.168.1.10,192.168.1.100,AUTH01,admin,SID-147089,dns_query,nginx,HTTPS,8080,failed,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000162,2026-06-11 14:40:02,10.0.0.5,192.168.1.101,WEB02,admin,SID-571979,login,nginx,UDP,8080,success,Medium,United States,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000526,2026-06-11 10:08:48,192.168.1.20,192.168.1.101,WEB01,guest,SID-191348,dns_query,sshd,HTTPS,80,failed,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000621,2026-06-11 15:39:10,10.0.0.8,10.0.0.10,WEB02,root,SID-255370,http_request,apache2,SSH,8080,failed,Low,Germany,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000499,2026-06-11 10:28:57,10.0.0.5,192.168.1.100,WEB02,admin,SID-716506,dns_query,systemd-resolved,UDP,53,success,Low,United States,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000168,2026-06-11 11:48:42,192.168.1.15,192.168.1.101,FW01,analyst,SID-129531,dns_query,apache2,TCP,53,success,Low,United States,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000749,2026-06-11 09:04:48,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000865,2026-06-11 10:04:16,91.240.118.172,10.0.0.10,DB01,unknown,SID-499251,port_scan,firewall,TCP,139,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000182,2026-06-11 12:55:58,192.168.1.15,192.168.1.100,WEB02,analyst,SID-267117,login,systemd-resolved,SSH,8080,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000113,2026-06-11 17:40:01,10.0.0.5,10.0.0.10,WEB01,analyst,SID-885653,http_request,apache2,SSH,443,success,Medium,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000344,2026-06-11 15:47:33,10.0.0.8,192.168.1.100,FW01,jhonatan,SID-247452,ssh,systemd-resolved,HTTPS,443,success,Low,United States,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000441,2026-06-11 09:19:16,192.168.1.10,192.168.1.101,WEB01,jhonatan,SID-498397,ssh,sshd,SSH,53,success,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000326,2026-06-11 13:54:10,192.168.1.10,10.0.0.10,WEB01,root,SID-966770,login,nginx,TCP,80,success,Medium,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000551,2026-06-11 18:01:10,192.168.1.20,10.0.0.10,WEB01,jhonatan,SID-300195,ssh,systemd-resolved,TCP,53,success,Low,Brazil,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000022,2026-06-11 12:37:10,192.168.1.15,10.0.0.10,FW01,jhonatan,SID-619747,http_request,nginx,UDP,8080,success,Low,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000770,2026-06-11 09:06:54,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000105,2026-06-11 11:37:24,192.168.1.15,192.168.1.101,WEB01,jhonatan,SID-460790,dns_query,apache2,HTTP,22,success,Medium,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000747,2026-06-11 09:04:36,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000922,2026-06-11 11:06:50,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-283701,http_request,apache2,HTTP,80,failed,High,Russia,Mozilla/5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000710,2026-06-11 09:00:54,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000826,2026-06-11 10:01:40,91.240.118.172,192.168.1.100,WEB02,unknown,SID-870998,port_scan,firewall,TCP,80,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000063,2026-06-11 14:08:54,192.168.1.20,10.0.0.10,WEB02,analyst,SID-410469,dns_query,apache2,UDP,8080,success,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000893,2026-06-11 11:02:00,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-527278,http_request,apache2,HTTPS,443,blocked,High,China,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000455,2026-06-11 09:07:35,192.168.1.10,192.168.1.100,WEB02,root,SID-836189,ssh,sshd,SSH,80,success,Medium,Germany,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000314,2026-06-11 14:58:36,192.168.1.20,192.168.1.100,WEB01,jhonatan,SID-802585,ssh,sshd,SSH,8080,failed,Low,United States,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000089,2026-06-11 11:34:32,192.168.1.15,10.0.0.10,WEB02,admin,SID-426587,dns_query,sshd,HTTP,80,success,Low,Brazil,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000786,2026-06-11 09:08:30,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000202,2026-06-11 11:09:13,10.0.0.8,192.168.1.100,WEB01,jhonatan,SID-310940,http_request,nginx,HTTP,80,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000870,2026-06-11 10:04:36,91.240.118.172,10.0.0.10,DB01,unknown,SID-806692,port_scan,firewall,TCP,53,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000594,2026-06-11 09:29:38,192.168.1.10,192.168.1.101,FW01,admin,SID-357948,dns_query,systemd-resolved,TCP,8080,success,Medium,United States,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000709,2026-06-11 09:00:48,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000700,2026-06-11 13:12:10,192.168.1.15,10.0.0.10,WEB02,root,SID-561188,dns_query,systemd-resolved,UDP,443,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000484,2026-06-11 11:57:00,192.168.1.10,192.168.1.100,FW01,admin,SID-484389,http_request,nginx,HTTP,443,success,Medium,United States,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000852,2026-06-11 10:03:24,91.240.118.172,192.168.1.100,DB01,unknown,SID-139047,port_scan,firewall,TCP,3306,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000223,2026-06-11 14:58:59,192.168.1.20,192.168.1.101,WEB01,service_account,SID-530335,http_request,apache2,SSH,80,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000471,2026-06-11 12:18:37,10.0.0.8,192.168.1.101,DB01,guest,SID-900171,http_request,apache2,UDP,8080,success,Medium,United States,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000921,2026-06-11 11:06:40,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-502295,http_request,nginx,HTTP,443,failed,High,China,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000109,2026-06-11 17:54:28,10.0.0.8,192.168.1.101,DB01,root,SID-985539,http_request,systemd-resolved,SSH,22,failed,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000993,2026-06-11 13:01:04,185.220.101.45,192.168.1.101,FW01,unknown,SID-919124,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000518,2026-06-11 14:38:39,10.0.0.5,192.168.1.101,FW01,admin,SID-282847,dns_query,apache2,HTTPS,22,success,Low,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000765,2026-06-11 09:06:24,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000424,2026-06-11 16:46:00,192.168.1.15,10.0.0.10,WEB01,analyst,SID-410018,http_request,nginx,UDP,22,success,Medium,United States,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000428,2026-06-11 13:20:21,10.0.0.5,10.0.0.10,WEB01,service_account,SID-674590,login,apache2,SSH,80,success,Low,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000181,2026-06-11 18:49:47,10.0.0.8,192.168.1.101,AUTH01,jhonatan,SID-634888,http_request,nginx,SSH,8080,failed,Medium,Brazil,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000128,2026-06-11 17:06:06,192.168.1.10,192.168.1.101,AUTH01,jhonatan,SID-335312,dns_query,apache2,SSH,22,success,Low,Germany,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000744,2026-06-11 09:04:18,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000532,2026-06-11 15:26:57,192.168.1.10,192.168.1.101,WEB01,guest,SID-603460,http_request,nginx,TCP,53,success,Low,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000589,2026-06-11 10:01:05,10.0.0.5,192.168.1.100,DB01,guest,SID-489207,ssh,apache2,HTTPS,22,success,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000656,2026-06-11 17:08:12,10.0.0.8,192.168.1.100,AUTH01,guest,SID-482720,dns_query,sshd,HTTPS,8080,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000815,2026-06-11 10:00:56,91.240.118.172,192.168.1.100,DB01,unknown,SID-945714,port_scan,firewall,TCP,23,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000894,2026-06-11 11:02:10,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-665608,http_request,nginx,HTTP,443,failed,High,China,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000582,2026-06-11 19:26:16,192.168.1.20,10.0.0.10,AUTH01,admin,SID-410416,dns_query,sshd,TCP,22,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000144,2026-06-11 12:12:58,10.0.0.8,10.0.0.10,DB01,jhonatan,SID-348971,login,apache2,UDP,443,success,Low,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000528,2026-06-11 17:48:05,10.0.0.8,10.0.0.10,WEB01,admin,SID-303868,dns_query,sshd,TCP,8080,success,Low,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000626,2026-06-11 18:30:42,192.168.1.20,192.168.1.100,WEB02,service_account,SID-481960,http_request,nginx,HTTP,53,success,Medium,Brazil,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000348,2026-06-11 17:11:42,192.168.1.15,10.0.0.10,WEB02,analyst,SID-972822,login,apache2,HTTP,80,failed,Low,United States,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000106,2026-06-11 08:37:24,10.0.0.5,10.0.0.10,WEB01,admin,SID-611714,ssh,apache2,HTTP,443,failed,Low,Germany,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000251,2026-06-11 10:38:07,192.168.1.20,10.0.0.10,FW01,admin,SID-812619,login,sshd,SSH,22,failed,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000835,2026-06-11 10:02:16,91.240.118.172,10.0.0.10,DB01,unknown,SID-297365,port_scan,firewall,TCP,25,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000746,2026-06-11 09:04:30,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000116,2026-06-11 15:17:08,192.168.1.15,10.0.0.10,FW01,guest,SID-426745,login,systemd-resolved,SSH,8080,success,Low,Brazil,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000682,2026-06-11 19:02:01,10.0.0.5,192.168.1.101,WEB01,root,SID-684980,ssh,sshd,HTTP,22,success,Low,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000764,2026-06-11 09:06:18,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000753,2026-06-11 09:05:12,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000711,2026-06-11 09:01:00,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000090,2026-06-11 12:23:16,192.168.1.20,10.0.0.10,FW01,jhonatan,SID-160924,dns_query,sshd,TCP,80,success,Low,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000607,2026-06-11 13:22:21,10.0.0.8,10.0.0.10,WEB02,analyst,SID-162243,dns_query,nginx,HTTP,8080,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000895,2026-06-11 11:02:20,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-500742,http_request,nginx,HTTPS,443,failed,Medium,China,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000667,2026-06-11 11:00:43,192.168.1.15,192.168.1.100,WEB02,analyst,SID-845665,login,sshd,TCP,8080,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000975,2026-06-11 13:00:28,185.220.101.45,10.0.0.10,FW01,unknown,SID-141218,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000562,2026-06-11 18:50:47,192.168.1.10,192.168.1.100,DB01,root,SID-203129,ssh,systemd-resolved,TCP,53,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000755,2026-06-11 09:05:24,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000134,2026-06-11 16:15:29,192.168.1.15,10.0.0.10,WEB02,service_account,SID-259206,login,sshd,HTTP,80,success,Medium,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000347,2026-06-11 17:06:57,192.168.1.20,192.168.1.101,WEB01,root,SID-626940,login,nginx,HTTPS,80,success,Low,Brazil,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000229,2026-06-11 08:03:20,192.168.1.20,192.168.1.100,AUTH01,analyst,SID-254988,http_request,apache2,UDP,53,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000655,2026-06-11 19:21:46,192.168.1.15,10.0.0.10,AUTH01,guest,SID-461763,dns_query,nginx,TCP,80,failed,Low,Brazil,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000599,2026-06-11 14:15:12,192.168.1.10,192.168.1.101,DB01,guest,SID-925379,dns_query,nginx,UDP,22,failed,Medium,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000112,2026-06-11 13:04:00,10.0.0.8,192.168.1.100,DB01,analyst,SID-482536,dns_query,sshd,TCP,8080,failed,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000976,2026-06-11 13:00:30,185.220.101.45,10.0.0.10,FW01,unknown,SID-930617,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000272,2026-06-11 12:19:14,10.0.0.8,10.0.0.10,WEB01,jhonatan,SID-868600,ssh,systemd-resolved,SSH,22,success,Medium,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000685,2026-06-11 15:28:19,10.0.0.5,192.168.1.100,WEB02,service_account,SID-904285,login,sshd,TCP,22,success,Medium,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000041,2026-06-11 09:46:43,192.168.1.20,192.168.1.100,FW01,analyst,SID-378604,login,nginx,TCP,8080,failed,Medium,Germany,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000203,2026-06-11 17:03:32,192.168.1.15,192.168.1.101,AUTH01,root,SID-126584,ssh,sshd,HTTP,443,success,Low,United States,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000820,2026-06-11 10:01:16,91.240.118.172,10.0.0.10,DB01,unknown,SID-889709,port_scan,firewall,TCP,3306,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000170,2026-06-11 08:19:07,10.0.0.8,192.168.1.101,WEB01,admin,SID-467490,dns_query,nginx,TCP,80,success,Medium,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000174,2026-06-11 17:00:43,10.0.0.8,192.168.1.101,DB01,service_account,SID-124014,dns_query,apache2,UDP,53,success,Low,Brazil,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000065,2026-06-11 08:07:01,192.168.1.10,192.168.1.100,WEB01,jhonatan,SID-296379,ssh,nginx,TCP,8080,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000481,2026-06-11 19:23:18,192.168.1.20,10.0.0.10,DB01,analyst,SID-335831,login,apache2,HTTPS,8080,success,Low,United States,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000008,2026-06-11 13:03:43,10.0.0.8,192.168.1.101,FW01,jhonatan,SID-958217,ssh,apache2,SSH,8080,failed,Low,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000696,2026-06-11 11:08:35,10.0.0.8,192.168.1.100,DB01,jhonatan,SID-319458,dns_query,nginx,SSH,8080,success,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000911,2026-06-11 11:05:00,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-974880,http_request,apache2,HTTP,443,failed,Medium,China,Mozilla/5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000732,2026-06-11 09:03:06,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000690,2026-06-11 17:17:06,192.168.1.10,10.0.0.10,AUTH01,service_account,SID-357080,dns_query,nginx,HTTPS,80,failed,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000995,2026-06-11 13:01:08,185.220.101.45,192.168.1.101,FW01,unknown,SID-588541,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000725,2026-06-11 09:02:24,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000500,2026-06-11 18:57:06,192.168.1.20,192.168.1.100,WEB01,service_account,SID-367199,dns_query,nginx,HTTP,80,success,Low,Germany,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000762,2026-06-11 09:06:06,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000640,2026-06-11 19:33:51,10.0.0.5,10.0.0.10,AUTH01,root,SID-143513,login,sshd,TCP,443,failed,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000293,2026-06-11 08:18:53,192.168.1.10,10.0.0.10,WEB02,guest,SID-639608,http_request,apache2,UDP,80,success,Low,Germany,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000317,2026-06-11 10:50:56,192.168.1.20,192.168.1.100,WEB02,root,SID-565209,ssh,apache2,HTTPS,22,success,Medium,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000929,2026-06-11 11:08:00,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-639024,http_request,nginx,HTTP,80,failed,Medium,Netherlands,Mozilla/5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000394,2026-06-11 14:48:20,192.168.1.10,192.168.1.100,WEB01,service_account,SID-837427,ssh,nginx,TCP,80,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000024,2026-06-11 13:46:19,10.0.0.5,192.168.1.101,AUTH01,guest,SID-104432,ssh,sshd,UDP,443,success,Low,United States,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000177,2026-06-11 17:13:33,192.168.1.10,192.168.1.101,WEB01,jhonatan,SID-516370,http_request,sshd,SSH,80,success,Low,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000769,2026-06-11 09:06:48,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000883,2026-06-11 11:00:20,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-185581,http_request,nginx,HTTPS,80,blocked,Medium,Netherlands,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000235,2026-06-11 19:46:31,192.168.1.10,192.168.1.101,DB01,admin,SID-575258,ssh,sshd,SSH,443,success,Low,United States,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000243,2026-06-11 14:26:52,192.168.1.15,192.168.1.101,FW01,admin,SID-211125,ssh,systemd-resolved,TCP,22,success,Medium,United States,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000176,2026-06-11 12:28:07,192.168.1.15,10.0.0.10,DB01,jhonatan,SID-921082,http_request,sshd,HTTP,80,success,Low,United States,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000803,2026-06-11 10:00:08,91.240.118.172,192.168.1.100,WEB02,unknown,SID-853209,port_scan,firewall,TCP,21,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000121,2026-06-11 09:39:24,192.168.1.20,10.0.0.10,DB01,root,SID-925816,http_request,systemd-resolved,TCP,443,success,Low,United States,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000009,2026-06-11 12:59:54,192.168.1.10,192.168.1.101,FW01,jhonatan,SID-182997,dns_query,systemd-resolved,HTTP,80,failed,Low,United States,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000184,2026-06-11 16:43:07,192.168.1.10,10.0.0.10,WEB02,jhonatan,SID-356221,ssh,systemd-resolved,TCP,22,failed,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000825,2026-06-11 10:01:36,91.240.118.172,192.168.1.100,DB01,unknown,SID-309940,port_scan,firewall,TCP,139,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000799,2026-06-11 09:09:48,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000907,2026-06-11 11:04:20,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-781805,http_request,nginx,HTTP,80,blocked,High,Netherlands,curl/8.5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000876,2026-06-11 10:05:00,91.240.118.172,10.0.0.10,DB01,unknown,SID-280585,port_scan,firewall,TCP,445,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000064,2026-06-11 08:35:36,192.168.1.20,10.0.0.10,AUTH01,guest,SID-790806,ssh,apache2,HTTPS,443,failed,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000007,2026-06-11 17:58:07,10.0.0.8,10.0.0.10,AUTH01,analyst,SID-299381,login,sshd,UDP,53,success,Medium,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000671,2026-06-11 08:36:58,192.168.1.15,192.168.1.101,WEB01,jhonatan,SID-371692,http_request,systemd-resolved,HTTP,443,success,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000563,2026-06-11 10:55:46,192.168.1.20,192.168.1.101,WEB01,service_account,SID-297079,dns_query,nginx,HTTPS,443,success,Medium,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000932,2026-06-11 12:01:00,203.0.113.10,192.168.1.101,AUTH01,admin,SID-643653,suspicious_login,sshd,SSH,22,success,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000706,2026-06-11 09:00:30,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000196,2026-06-11 19:50:29,10.0.0.8,192.168.1.101,WEB01,analyst,SID-290118,ssh,sshd,SSH,8080,success,Low,Brazil,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000261,2026-06-11 09:26:25,192.168.1.15,192.168.1.100,AUTH01,service_account,SID-692486,http_request,apache2,SSH,8080,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000382,2026-06-11 13:56:17,10.0.0.8,10.0.0.10,DB01,service_account,SID-815086,dns_query,sshd,SSH,53,failed,Medium,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000139,2026-06-11 18:12:42,192.168.1.10,10.0.0.10,FW01,admin,SID-388632,dns_query,sshd,TCP,8080,failed,Medium,United States,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000437,2026-06-11 18:10:26,192.168.1.10,192.168.1.100,DB01,root,SID-349472,http_request,systemd-resolved,UDP,443,failed,Medium,Germany,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000292,2026-06-11 17:56:36,10.0.0.5,10.0.0.10,WEB02,jhonatan,SID-154814,dns_query,systemd-resolved,UDP,80,failed,Low,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000331,2026-06-11 10:00:35,192.168.1.10,10.0.0.10,WEB02,jhonatan,SID-387761,ssh,apache2,HTTP,8080,failed,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000818,2026-06-11 10:01:08,91.240.118.172,192.168.1.101,DB01,unknown,SID-375456,port_scan,firewall,TCP,22,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000739,2026-06-11 09:03:48,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000324,2026-06-11 10:51:57,192.168.1.15,192.168.1.101,DB01,service_account,SID-804728,login,sshd,HTTPS,22,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000364,2026-06-11 14:00:59,10.0.0.8,192.168.1.100,WEB01,guest,SID-449018,login,systemd-resolved,TCP,443,success,Low,Brazil,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000834,2026-06-11 10:02:12,91.240.118.172,10.0.0.10,DB01,unknown,SID-664715,port_scan,firewall,TCP,25,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000508,2026-06-11 14:07:46,10.0.0.5,10.0.0.10,DB01,service_account,SID-179568,http_request,apache2,SSH,53,success,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000873,2026-06-11 10:04:48,91.240.118.172,192.168.1.101,DB01,unknown,SID-793700,port_scan,firewall,TCP,80,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000529,2026-06-11 18:28:09,192.168.1.10,10.0.0.10,AUTH01,jhonatan,SID-844117,ssh,systemd-resolved,TCP,443,success,Medium,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000372,2026-06-11 18:38:53,192.168.1.20,192.168.1.101,WEB01,root,SID-190003,ssh,systemd-resolved,TCP,22,success,Low,Germany,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000547,2026-06-11 08:03:27,192.168.1.15,10.0.0.10,WEB02,analyst,SID-586431,dns_query,nginx,HTTP,22,failed,Low,Germany,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000546,2026-06-11 09:59:39,192.168.1.10,10.0.0.10,WEB02,root,SID-297156,http_request,systemd-resolved,TCP,8080,success,Medium,Germany,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000485,2026-06-11 08:13:35,192.168.1.20,192.168.1.100,DB01,root,SID-137521,login,sshd,HTTPS,53,failed,Medium,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000593,2026-06-11 09:08:44,192.168.1.20,10.0.0.10,WEB01,jhonatan,SID-141485,http_request,nginx,UDP,443,success,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000443,2026-06-11 09:10:57,10.0.0.5,10.0.0.10,WEB01,admin,SID-877616,ssh,systemd-resolved,HTTPS,80,success,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000123,2026-06-11 13:50:15,192.168.1.20,192.168.1.101,WEB01,service_account,SID-937699,http_request,apache2,TCP,443,success,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000217,2026-06-11 17:03:40,10.0.0.5,192.168.1.101,FW01,admin,SID-275293,login,nginx,UDP,8080,success,Medium,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000699,2026-06-11 12:22:07,10.0.0.8,192.168.1.100,WEB01,root,SID-847342,dns_query,sshd,SSH,8080,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000861,2026-06-11 10:04:00,91.240.118.172,192.168.1.101,DB01,unknown,SID-533547,port_scan,firewall,TCP,445,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000302,2026-06-11 17:16:28,192.168.1.10,10.0.0.10,AUTH01,root,SID-313972,dns_query,nginx,UDP,22,failed,Low,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000945,2026-06-11 12:14:00,185.220.101.45,192.168.1.100,WEB01,root,SID-232189,suspicious_login,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000855,2026-06-11 10:03:36,91.240.118.172,192.168.1.101,WEB01,unknown,SID-962940,port_scan,firewall,TCP,443,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000530,2026-06-11 09:03:30,10.0.0.8,192.168.1.100,WEB02,jhonatan,SID-588409,login,systemd-resolved,HTTP,22,failed,Low,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000899,2026-06-11 11:03:00,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-125507,http_request,apache2,HTTP,80,blocked,Medium,Netherlands,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000871,2026-06-11 10:04:40,91.240.118.172,192.168.1.101,WEB02,unknown,SID-379122,port_scan,firewall,TCP,3306,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000738,2026-06-11 09:03:42,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000611,2026-06-11 17:26:13,10.0.0.5,192.168.1.101,DB01,jhonatan,SID-114769,ssh,systemd-resolved,SSH,53,success,Low,United States,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000597,2026-06-11 08:17:39,192.168.1.20,192.168.1.101,WEB02,analyst,SID-724617,dns_query,nginx,UDP,53,success,Low,Brazil,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000405,2026-06-11 08:19:43,192.168.1.15,192.168.1.100,WEB01,guest,SID-778000,dns_query,nginx,HTTPS,22,failed,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000937,2026-06-11 12:06:00,203.0.113.10,192.168.1.101,WEB01,root,SID-132740,suspicious_login,sshd,SSH,22,success,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000285,2026-06-11 14:32:16,10.0.0.5,10.0.0.10,WEB02,admin,SID-327730,ssh,sshd,HTTP,443,success,Low,United States,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000586,2026-06-11 17:25:22,192.168.1.10,192.168.1.101,AUTH01,analyst,SID-604351,dns_query,systemd-resolved,HTTP,443,success,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000606,2026-06-11 09:54:14,192.168.1.10,192.168.1.100,WEB01,guest,SID-744162,ssh,systemd-resolved,UDP,8080,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000548,2026-06-11 17:22:06,192.168.1.20,10.0.0.10,WEB01,jhonatan,SID-519100,ssh,systemd-resolved,TCP,80,success,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000885,2026-06-11 11:00:40,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-206556,http_request,apache2,HTTP,443,failed,Medium,China,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000340,2026-06-11 09:05:13,10.0.0.8,192.168.1.101,DB01,service_account,SID-642003,login,systemd-resolved,SSH,22,success,Medium,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000867,2026-06-11 10:04:24,91.240.118.172,192.168.1.100,WEB01,unknown,SID-765214,port_scan,firewall,TCP,445,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000346,2026-06-11 14:14:27,10.0.0.8,192.168.1.100,WEB02,analyst,SID-508873,login,apache2,UDP,8080,failed,Medium,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000370,2026-06-11 09:58:58,10.0.0.5,192.168.1.100,AUTH01,guest,SID-997596,dns_query,apache2,TCP,443,success,Low,United States,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000954,2026-06-11 12:23:00,45.155.205.233,10.0.0.10,AUTH01,root,SID-496924,suspicious_login,sshd,SSH,22,success,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000055,2026-06-11 08:31:00,192.168.1.15,192.168.1.101,WEB01,jhonatan,SID-326130,dns_query,nginx,HTTP,8080,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000492,2026-06-11 14:32:42,10.0.0.8,10.0.0.10,FW01,guest,SID-611843,ssh,nginx,TCP,53,success,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000435,2026-06-11 19:15:08,10.0.0.8,192.168.1.101,WEB02,service_account,SID-334077,ssh,apache2,UDP,8080,success,Medium,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000903,2026-06-11 11:03:40,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-453290,http_request,apache2,HTTPS,443,blocked,Medium,Russia,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000495,2026-06-11 08:18:37,192.168.1.10,192.168.1.100,DB01,service_account,SID-306088,http_request,systemd-resolved,SSH,53,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000828,2026-06-11 10:01:48,91.240.118.172,192.168.1.100,DB01,unknown,SID-560453,port_scan,firewall,TCP,21,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000248,2026-06-11 14:15:33,192.168.1.10,192.168.1.101,FW01,admin,SID-340699,ssh,nginx,UDP,443,success,Medium,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000624,2026-06-11 08:28:15,10.0.0.8,10.0.0.10,WEB01,admin,SID-519549,http_request,nginx,TCP,443,success,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000788,2026-06-11 09:08:42,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000496,2026-06-11 19:31:12,192.168.1.15,192.168.1.101,AUTH01,root,SID-682939,dns_query,nginx,SSH,22,success,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000013,2026-06-11 08:47:59,192.168.1.10,192.168.1.101,DB01,jhonatan,SID-782862,login,sshd,UDP,443,failed,Low,United States,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000845,2026-06-11 10:02:56,91.240.118.172,192.168.1.100,WEB01,unknown,SID-312972,port_scan,firewall,TCP,8080,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000714,2026-06-11 09:01:18,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000910,2026-06-11 11:04:50,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-754895,http_request,apache2,HTTP,443,failed,High,Russia,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000791,2026-06-11 09:09:00,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000023,2026-06-11 16:43:03,192.168.1.20,192.168.1.100,WEB02,root,SID-424856,http_request,systemd-resolved,SSH,80,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000958,2026-06-11 12:27:00,185.220.101.45,192.168.1.100,WEB01,root,SID-777372,suspicious_login,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000538,2026-06-11 15:16:44,10.0.0.5,192.168.1.101,WEB01,jhonatan,SID-225636,ssh,systemd-resolved,UDP,443,success,Low,Germany,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000575,2026-06-11 10:01:21,10.0.0.5,192.168.1.101,FW01,root,SID-781368,dns_query,systemd-resolved,HTTPS,443,success,Low,Brazil,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000602,2026-06-11 13:35:57,192.168.1.20,192.168.1.100,WEB01,analyst,SID-718822,login,nginx,SSH,8080,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000213,2026-06-11 09:02:47,10.0.0.5,192.168.1.100,FW01,analyst,SID-382202,login,apache2,HTTP,8080,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000590,2026-06-11 15:01:34,10.0.0.5,192.168.1.101,WEB02,root,SID-188204,http_request,apache2,HTTP,80,failed,Low,Brazil,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000846,2026-06-11 10:03:00,91.240.118.172,10.0.0.10,WEB02,unknown,SID-995433,port_scan,firewall,TCP,25,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000805,2026-06-11 10:00:16,91.240.118.172,10.0.0.10,DB01,unknown,SID-933192,port_scan,firewall,TCP,25,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000693,2026-06-11 12:33:38,10.0.0.5,192.168.1.100,FW01,root,SID-444891,login,apache2,HTTPS,22,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000336,2026-06-11 13:37:03,192.168.1.15,10.0.0.10,WEB01,analyst,SID-828791,ssh,systemd-resolved,HTTP,53,failed,Medium,Germany,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000840,2026-06-11 10:02:36,91.240.118.172,10.0.0.10,DB01,unknown,SID-987131,port_scan,firewall,TCP,80,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000758,2026-06-11 09:05:42,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000916,2026-06-11 11:05:50,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-201627,http_request,nginx,HTTP,443,failed,High,China,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000982,2026-06-11 13:00:42,185.220.101.45,192.168.1.100,FW01,unknown,SID-687919,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000101,2026-06-11 15:33:32,192.168.1.20,10.0.0.10,DB01,root,SID-393362,login,nginx,TCP,80,success,Low,Brazil,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000161,2026-06-11 14:27:30,10.0.0.5,192.168.1.100,WEB01,admin,SID-616208,dns_query,systemd-resolved,UDP,8080,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000259,2026-06-11 18:26:08,10.0.0.8,192.168.1.100,WEB02,guest,SID-491900,dns_query,sshd,TCP,53,failed,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000409,2026-06-11 19:12:31,10.0.0.8,10.0.0.10,WEB02,admin,SID-900559,login,nginx,UDP,80,failed,Low,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000091,2026-06-11 17:02:27,192.168.1.10,192.168.1.100,WEB02,jhonatan,SID-292128,dns_query,systemd-resolved,UDP,22,success,Low,Germany,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000666,2026-06-11 14:09:13,192.168.1.10,10.0.0.10,FW01,guest,SID-865242,dns_query,apache2,HTTP,53,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000956,2026-06-11 12:25:00,185.220.101.45,192.168.1.100,WEB01,admin,SID-480941,suspicious_login,sshd,SSH,22,success,High,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000675,2026-06-11 12:56:10,10.0.0.8,10.0.0.10,WEB01,admin,SID-418853,dns_query,systemd-resolved,SSH,8080,success,Low,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000947,2026-06-11 12:16:00,185.220.101.45,192.168.1.100,AUTH01,root,SID-894299,suspicious_login,sshd,SSH,22,success,Critical,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000802,2026-06-11 10:00:04,91.240.118.172,192.168.1.100,WEB02,unknown,SID-338559,port_scan,firewall,TCP,21,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000930,2026-06-11 11:08:10,45.155.205.233,10.0.0.10,WEB01,anonymous,SID-263457,http_request,apache2,HTTP,80,failed,Medium,Russia,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000263,2026-06-11 14:56:52,10.0.0.5,192.168.1.100,FW01,root,SID-943063,ssh,systemd-resolved,HTTPS,8080,success,Low,Germany,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000967,2026-06-11 13:00:12,185.220.101.45,192.168.1.100,FW01,unknown,SID-742727,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000849,2026-06-11 10:03:12,91.240.118.172,10.0.0.10,DB01,unknown,SID-390404,port_scan,firewall,TCP,3389,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000912,2026-06-11 11:05:10,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-219868,http_request,apache2,HTTP,80,blocked,High,Russia,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000266,2026-06-11 08:36:25,192.168.1.20,10.0.0.10,WEB02,service_account,SID-500308,dns_query,nginx,HTTP,80,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000843,2026-06-11 10:02:48,91.240.118.172,192.168.1.100,WEB02,unknown,SID-594831,port_scan,firewall,TCP,23,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000299,2026-06-11 08:34:09,10.0.0.5,192.168.1.100,AUTH01,guest,SID-528106,http_request,nginx,HTTP,53,success,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000061,2026-06-11 10:30:30,10.0.0.5,10.0.0.10,WEB01,admin,SID-745627,ssh,apache2,UDP,80,failed,Medium,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000120,2026-06-11 10:18:22,192.168.1.20,192.168.1.100,DB01,analyst,SID-127809,login,apache2,HTTP,80,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000968,2026-06-11 13:00:14,185.220.101.45,10.0.0.10,FW01,unknown,SID-252141,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000236,2026-06-11 11:59:23,192.168.1.20,10.0.0.10,AUTH01,guest,SID-504795,http_request,systemd-resolved,HTTPS,8080,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000857,2026-06-11 10:03:44,91.240.118.172,192.168.1.100,DB01,unknown,SID-816398,port_scan,firewall,TCP,443,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000545,2026-06-11 18:28:32,10.0.0.5,10.0.0.10,AUTH01,admin,SID-272862,http_request,systemd-resolved,TCP,443,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000419,2026-06-11 16:57:10,10.0.0.8,192.168.1.101,AUTH01,guest,SID-271538,ssh,apache2,HTTPS,80,success,Medium,Brazil,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000253,2026-06-11 18:29:14,10.0.0.8,192.168.1.101,WEB01,jhonatan,SID-677861,login,apache2,HTTPS,22,success,Medium,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000406,2026-06-11 18:09:08,192.168.1.10,192.168.1.100,WEB01,admin,SID-499828,dns_query,apache2,HTTPS,80,success,Low,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000757,2026-06-11 09:05:36,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000564,2026-06-11 16:41:33,192.168.1.20,10.0.0.10,DB01,root,SID-979618,ssh,sshd,HTTPS,80,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000193,2026-06-11 13:20:02,192.168.1.20,192.168.1.101,DB01,admin,SID-949546,login,systemd-resolved,SSH,22,success,Medium,Brazil,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000824,2026-06-11 10:01:32,91.240.118.172,192.168.1.101,DB01,unknown,SID-383726,port_scan,firewall,TCP,23,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000617,2026-06-11 11:52:03,192.168.1.20,192.168.1.101,DB01,analyst,SID-782264,login,systemd-resolved,HTTPS,8080,success,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000527,2026-06-11 11:13:48,10.0.0.5,192.168.1.101,WEB02,service_account,SID-653658,dns_query,sshd,HTTPS,80,success,Low,United States,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000856,2026-06-11 10:03:40,91.240.118.172,10.0.0.10,WEB01,unknown,SID-801972,port_scan,firewall,TCP,139,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000417,2026-06-11 12:53:38,192.168.1.10,10.0.0.10,WEB02,service_account,SID-612131,dns_query,nginx,SSH,80,success,Medium,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000691,2026-06-11 17:29:49,192.168.1.20,10.0.0.10,AUTH01,root,SID-113352,dns_query,nginx,SSH,443,success,Low,Brazil,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000742,2026-06-11 09:04:06,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000469,2026-06-11 14:36:08,192.168.1.15,192.168.1.101,DB01,root,SID-290601,ssh,sshd,UDP,80,success,Medium,Brazil,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000892,2026-06-11 11:01:50,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-774892,http_request,nginx,HTTPS,443,blocked,Medium,Russia,Mozilla/5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000798,2026-06-11 09:09:42,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000882,2026-06-11 11:00:10,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-593639,http_request,nginx,HTTPS,80,failed,High,Russia,Mozilla/5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000466,2026-06-11 12:05:36,192.168.1.20,192.168.1.100,AUTH01,service_account,SID-841832,dns_query,nginx,HTTPS,80,success,Medium,United States,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000147,2026-06-11 08:02:53,10.0.0.5,10.0.0.10,FW01,jhonatan,SID-605767,ssh,apache2,HTTP,22,success,Low,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000490,2026-06-11 14:17:58,192.168.1.15,192.168.1.100,DB01,jhonatan,SID-793222,http_request,sshd,HTTPS,443,success,Medium,United States,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000407,2026-06-11 09:41:59,192.168.1.15,10.0.0.10,WEB02,admin,SID-791134,login,systemd-resolved,UDP,80,failed,Low,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000576,2026-06-11 14:01:06,192.168.1.20,10.0.0.10,WEB01,root,SID-130875,http_request,systemd-resolved,HTTPS,443,success,Low,United States,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000723,2026-06-11 09:02:12,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000994,2026-06-11 13:01:06,185.220.101.45,192.168.1.100,FW01,unknown,SID-720064,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000509,2026-06-11 18:12:55,10.0.0.5,10.0.0.10,WEB01,root,SID-485696,dns_query,systemd-resolved,SSH,53,success,Low,United States,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000814,2026-06-11 10:00:52,91.240.118.172,192.168.1.100,WEB02,unknown,SID-190557,port_scan,firewall,TCP,22,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000309,2026-06-11 18:51:06,10.0.0.8,192.168.1.101,AUTH01,admin,SID-740057,dns_query,nginx,HTTPS,443,success,Medium,Brazil,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000639,2026-06-11 13:29:41,192.168.1.15,192.168.1.101,DB01,root,SID-397527,login,sshd,HTTPS,22,success,Low,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000242,2026-06-11 17:58:17,10.0.0.5,192.168.1.100,FW01,jhonatan,SID-429170,login,systemd-resolved,HTTPS,53,success,Medium,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000649,2026-06-11 10:04:53,10.0.0.8,192.168.1.101,AUTH01,service_account,SID-259296,http_request,nginx,UDP,443,failed,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000295,2026-06-11 10:20:22,192.168.1.15,10.0.0.10,AUTH01,analyst,SID-891880,ssh,sshd,UDP,22,failed,Low,United States,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000823,2026-06-11 10:01:28,91.240.118.172,10.0.0.10,WEB01,unknown,SID-643334,port_scan,firewall,TCP,139,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000169,2026-06-11 18:13:50,192.168.1.10,192.168.1.100,FW01,service_account,SID-476264,ssh,nginx,UDP,8080,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000453,2026-06-11 08:25:13,192.168.1.20,192.168.1.100,FW01,jhonatan,SID-858631,ssh,apache2,UDP,443,failed,Medium,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000431,2026-06-11 15:12:02,192.168.1.10,192.168.1.100,DB01,service_account,SID-616524,ssh,apache2,HTTP,80,success,Medium,United States,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000211,2026-06-11 14:13:54,10.0.0.8,192.168.1.100,WEB02,jhonatan,SID-152632,http_request,apache2,HTTPS,80,success,Low,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000478,2026-06-11 18:33:12,192.168.1.10,10.0.0.10,AUTH01,guest,SID-667709,ssh,nginx,TCP,443,success,Low,United States,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000284,2026-06-11 14:48:17,10.0.0.5,10.0.0.10,WEB02,guest,SID-928067,ssh,nginx,HTTPS,22,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000080,2026-06-11 10:42:18,10.0.0.5,192.168.1.100,DB01,service_account,SID-993932,ssh,apache2,TCP,443,success,Low,Brazil,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000335,2026-06-11 10:25:39,10.0.0.8,192.168.1.101,DB01,analyst,SID-659175,http_request,systemd-resolved,UDP,443,success,Medium,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000851,2026-06-11 10:03:20,91.240.118.172,192.168.1.101,DB01,unknown,SID-667294,port_scan,firewall,TCP,21,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000026,2026-06-11 14:22:23,10.0.0.8,10.0.0.10,DB01,jhonatan,SID-693671,http_request,sshd,UDP,8080,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000853,2026-06-11 10:03:28,91.240.118.172,192.168.1.101,WEB01,unknown,SID-868256,port_scan,firewall,TCP,139,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000737,2026-06-11 09:03:36,91.240.118.172,192.168.1.100,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000104,2026-06-11 12:16:26,10.0.0.8,10.0.0.10,WEB02,analyst,SID-635358,login,apache2,TCP,22,failed,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000864,2026-06-11 10:04:12,91.240.118.172,192.168.1.100,WEB02,unknown,SID-964307,port_scan,firewall,TCP,3389,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000054,2026-06-11 11:16:57,192.168.1.20,192.168.1.100,FW01,analyst,SID-993954,dns_query,systemd-resolved,SSH,443,success,Low,Germany,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000519,2026-06-11 14:51:15,192.168.1.15,192.168.1.100,AUTH01,jhonatan,SID-738542,login,systemd-resolved,HTTP,443,success,Low,Brazil,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000280,2026-06-11 10:27:59,10.0.0.5,192.168.1.101,WEB01,root,SID-501199,login,apache2,TCP,443,success,Medium,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000646,2026-06-11 11:22:30,192.168.1.15,192.168.1.100,FW01,admin,SID-470859,login,systemd-resolved,TCP,80,success,Low,Germany,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000775,2026-06-11 09:07:24,91.240.118.172,192.168.1.100,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000539,2026-06-11 14:31:39,10.0.0.8,192.168.1.101,AUTH01,jhonatan,SID-421574,http_request,systemd-resolved,HTTPS,443,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000833,2026-06-11 10:02:08,91.240.118.172,192.168.1.101,WEB02,unknown,SID-335401,port_scan,firewall,TCP,139,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000373,2026-06-11 13:16:09,10.0.0.8,10.0.0.10,AUTH01,jhonatan,SID-782307,login,sshd,HTTP,53,success,Low,Germany,Mozilla/5.0,allowed,DNS,Normal user activity detected
+EVT-000333,2026-06-11 10:37:48,10.0.0.5,10.0.0.10,DB01,root,SID-167746,ssh,sshd,HTTPS,22,success,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000660,2026-06-11 16:50:06,192.168.1.15,192.168.1.100,FW01,admin,SID-281825,http_request,systemd-resolved,TCP,8080,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000073,2026-06-11 12:52:06,10.0.0.5,192.168.1.100,FW01,analyst,SID-506447,http_request,apache2,HTTP,8080,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000316,2026-06-11 11:03:54,192.168.1.10,192.168.1.100,WEB02,jhonatan,SID-450677,dns_query,systemd-resolved,HTTPS,53,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000964,2026-06-11 13:00:06,185.220.101.45,192.168.1.101,FW01,unknown,SID-554456,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000787,2026-06-11 09:08:36,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000143,2026-06-11 15:30:41,192.168.1.20,192.168.1.101,WEB01,root,SID-395071,ssh,sshd,SSH,443,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000677,2026-06-11 13:31:48,192.168.1.15,192.168.1.101,WEB02,root,SID-377315,login,apache2,HTTP,80,success,Medium,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000992,2026-06-11 13:01:02,185.220.101.45,192.168.1.101,FW01,unknown,SID-921922,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000342,2026-06-11 12:07:36,10.0.0.5,10.0.0.10,DB01,analyst,SID-379171,http_request,systemd-resolved,HTTPS,8080,success,Medium,Germany,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000381,2026-06-11 09:01:06,10.0.0.5,10.0.0.10,WEB02,service_account,SID-130396,login,apache2,HTTPS,443,success,Medium,United States,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000107,2026-06-11 15:53:22,10.0.0.8,192.168.1.101,WEB02,root,SID-208183,login,apache2,TCP,53,success,Low,Germany,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000613,2026-06-11 08:22:48,10.0.0.5,192.168.1.100,WEB02,jhonatan,SID-903031,ssh,sshd,HTTPS,80,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000553,2026-06-11 19:57:20,192.168.1.15,192.168.1.100,WEB01,admin,SID-811340,dns_query,nginx,HTTP,80,failed,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000303,2026-06-11 18:48:54,192.168.1.10,10.0.0.10,DB01,jhonatan,SID-796684,http_request,nginx,SSH,8080,success,Medium,United States,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000763,2026-06-11 09:06:12,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000644,2026-06-11 10:36:08,192.168.1.10,192.168.1.100,FW01,analyst,SID-848942,dns_query,apache2,HTTPS,8080,failed,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000216,2026-06-11 10:25:56,192.168.1.10,192.168.1.100,WEB01,service_account,SID-208858,ssh,apache2,SSH,22,success,Medium,Germany,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000633,2026-06-11 12:08:39,10.0.0.5,10.0.0.10,AUTH01,admin,SID-816413,login,apache2,UDP,443,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000291,2026-06-11 10:04:01,10.0.0.5,192.168.1.101,AUTH01,service_account,SID-129204,login,sshd,HTTP,22,success,Low,Brazil,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000745,2026-06-11 09:04:24,91.240.118.172,10.0.0.10,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000429,2026-06-11 15:35:22,10.0.0.8,10.0.0.10,DB01,admin,SID-344175,http_request,sshd,TCP,53,success,Low,Brazil,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000733,2026-06-11 09:03:12,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000332,2026-06-11 15:53:51,10.0.0.8,10.0.0.10,FW01,jhonatan,SID-996314,login,nginx,SSH,8080,success,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000027,2026-06-11 16:24:54,10.0.0.5,192.168.1.101,DB01,root,SID-744121,dns_query,nginx,HTTP,80,success,Medium,Germany,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000379,2026-06-11 17:06:28,192.168.1.20,10.0.0.10,DB01,service_account,SID-810219,http_request,systemd-resolved,SSH,53,success,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000703,2026-06-11 09:00:12,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000122,2026-06-11 15:05:58,192.168.1.10,192.168.1.100,WEB01,admin,SID-249202,http_request,systemd-resolved,HTTPS,80,success,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000165,2026-06-11 09:51:52,192.168.1.20,10.0.0.10,FW01,admin,SID-833125,ssh,apache2,UDP,8080,failed,Medium,Brazil,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000996,2026-06-11 13:01:10,185.220.101.45,192.168.1.100,FW01,unknown,SID-712085,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000124,2026-06-11 17:20:07,10.0.0.5,10.0.0.10,AUTH01,admin,SID-355913,dns_query,apache2,TCP,80,success,Medium,United States,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000585,2026-06-11 20:00:37,10.0.0.8,192.168.1.100,WEB01,admin,SID-718115,dns_query,sshd,SSH,53,failed,Medium,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000140,2026-06-11 08:56:42,192.168.1.10,192.168.1.101,DB01,analyst,SID-599331,http_request,systemd-resolved,HTTPS,443,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000859,2026-06-11 10:03:52,91.240.118.172,10.0.0.10,WEB02,unknown,SID-829972,port_scan,firewall,TCP,3389,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000241,2026-06-11 14:28:43,10.0.0.8,10.0.0.10,DB01,service_account,SID-280112,http_request,nginx,HTTPS,443,success,Low,Germany,Firefox/127.0,logged,Nginx,Normal user activity detected
+EVT-000772,2026-06-11 09:07:06,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000635,2026-06-11 12:54:09,192.168.1.15,192.168.1.101,FW01,jhonatan,SID-172971,ssh,apache2,UDP,22,failed,Medium,Brazil,Chrome/126.0,logged,Apache,Normal user activity detected
+EVT-000832,2026-06-11 10:02:04,91.240.118.172,192.168.1.100,DB01,unknown,SID-245978,port_scan,firewall,TCP,445,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000351,2026-06-11 17:48:56,10.0.0.8,192.168.1.100,WEB01,root,SID-628652,ssh,nginx,TCP,80,failed,Low,United States,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000069,2026-06-11 17:45:42,10.0.0.5,192.168.1.101,WEB02,service_account,SID-476607,ssh,apache2,TCP,53,success,Low,Brazil,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000750,2026-06-11 09:04:54,91.240.118.172,192.168.1.100,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000220,2026-06-11 13:31:53,10.0.0.8,192.168.1.101,WEB01,service_account,SID-774264,http_request,nginx,SSH,443,failed,Medium,Germany,curl/8.5.0,allowed,Syslog,Normal user activity detected
+EVT-000760,2026-06-11 09:05:54,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000680,2026-06-11 09:48:43,192.168.1.20,192.168.1.100,FW01,admin,SID-121339,dns_query,nginx,TCP,443,failed,Medium,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000665,2026-06-11 16:39:41,192.168.1.10,10.0.0.10,FW01,admin,SID-393468,login,apache2,HTTP,53,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000081,2026-06-11 16:43:05,10.0.0.8,192.168.1.100,FW01,admin,SID-284066,login,nginx,TCP,80,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000581,2026-06-11 16:19:20,192.168.1.15,192.168.1.100,WEB02,root,SID-626979,dns_query,nginx,HTTP,8080,success,Low,United States,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000277,2026-06-11 16:30:21,192.168.1.20,192.168.1.101,WEB01,root,SID-999674,dns_query,sshd,UDP,8080,success,Low,Germany,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000491,2026-06-11 16:18:28,192.168.1.20,10.0.0.10,AUTH01,service_account,SID-104190,http_request,systemd-resolved,HTTP,443,success,Low,United States,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000844,2026-06-11 10:02:52,91.240.118.172,10.0.0.10,DB01,unknown,SID-467575,port_scan,firewall,TCP,23,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000132,2026-06-11 15:19:07,192.168.1.20,10.0.0.10,DB01,root,SID-963208,ssh,nginx,HTTPS,443,success,Low,United States,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000400,2026-06-11 09:45:34,10.0.0.5,192.168.1.100,AUTH01,service_account,SID-382318,dns_query,apache2,TCP,22,failed,Medium,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000697,2026-06-11 18:26:10,10.0.0.8,10.0.0.10,AUTH01,service_account,SID-311699,login,nginx,HTTP,53,success,Low,United States,curl/8.5.0,logged,Syslog,Normal user activity detected
+EVT-000567,2026-06-11 12:24:47,192.168.1.20,192.168.1.100,WEB02,root,SID-919516,dns_query,sshd,HTTP,443,failed,Low,Brazil,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000573,2026-06-11 12:22:14,10.0.0.8,192.168.1.101,WEB01,admin,SID-706328,http_request,apache2,TCP,8080,success,Medium,United States,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000249,2026-06-11 13:05:25,10.0.0.8,192.168.1.100,DB01,admin,SID-772160,dns_query,sshd,UDP,80,success,Medium,Germany,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000970,2026-06-11 13:00:18,185.220.101.45,192.168.1.101,FW01,unknown,SID-758244,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000886,2026-06-11 11:00:50,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-397589,http_request,nginx,HTTPS,80,blocked,High,China,Mozilla/5.0,blocked,Apache,Suspicious HTTP request detected
+EVT-000514,2026-06-11 09:09:56,10.0.0.8,192.168.1.100,FW01,admin,SID-497041,ssh,apache2,TCP,22,success,Low,Germany,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000830,2026-06-11 10:01:56,91.240.118.172,192.168.1.101,WEB02,unknown,SID-819343,port_scan,firewall,TCP,443,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000425,2026-06-11 17:12:31,10.0.0.5,192.168.1.100,DB01,root,SID-508052,login,sshd,UDP,53,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000460,2026-06-11 12:09:44,192.168.1.15,10.0.0.10,WEB01,root,SID-240288,ssh,apache2,TCP,443,success,Low,United States,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000536,2026-06-11 15:35:00,10.0.0.8,192.168.1.101,FW01,service_account,SID-766969,login,systemd-resolved,UDP,8080,failed,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000029,2026-06-11 18:06:13,192.168.1.20,192.168.1.101,WEB01,root,SID-459185,http_request,sshd,TCP,80,failed,Low,United States,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000240,2026-06-11 18:10:10,10.0.0.5,192.168.1.100,FW01,root,SID-129811,login,nginx,HTTPS,53,success,Low,Brazil,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000115,2026-06-11 15:20:13,10.0.0.5,192.168.1.100,AUTH01,jhonatan,SID-742208,dns_query,nginx,HTTPS,53,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000580,2026-06-11 19:31:53,192.168.1.10,192.168.1.100,WEB02,service_account,SID-628776,login,nginx,UDP,8080,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000819,2026-06-11 10:01:12,91.240.118.172,192.168.1.101,DB01,unknown,SID-190775,port_scan,firewall,TCP,8080,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000636,2026-06-11 14:19:58,10.0.0.8,192.168.1.101,WEB02,service_account,SID-672893,dns_query,apache2,UDP,22,success,Low,Brazil,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000021,2026-06-11 09:22:41,192.168.1.20,10.0.0.10,AUTH01,root,SID-700765,dns_query,apache2,SSH,80,failed,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000354,2026-06-11 12:03:13,10.0.0.5,192.168.1.100,WEB01,service_account,SID-769058,ssh,systemd-resolved,HTTPS,22,failed,Low,United States,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000137,2026-06-11 19:53:21,192.168.1.15,10.0.0.10,DB01,root,SID-850550,http_request,systemd-resolved,TCP,80,success,Low,Brazil,Chrome/126.0,allowed,SSH,Normal user activity detected
+EVT-000754,2026-06-11 09:05:18,91.240.118.172,10.0.0.10,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000393,2026-06-11 15:15:59,192.168.1.15,10.0.0.10,WEB01,service_account,SID-429470,login,sshd,UDP,80,success,Low,Brazil,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000154,2026-06-11 15:32:11,192.168.1.10,192.168.1.101,DB01,service_account,SID-188778,http_request,nginx,UDP,53,failed,Medium,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000619,2026-06-11 17:57:27,10.0.0.5,192.168.1.100,WEB01,analyst,SID-213214,ssh,sshd,HTTP,8080,failed,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000152,2026-06-11 17:00:17,10.0.0.5,192.168.1.101,DB01,admin,SID-462841,dns_query,apache2,UDP,80,success,Low,Germany,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000433,2026-06-11 18:31:34,192.168.1.20,10.0.0.10,FW01,jhonatan,SID-413405,http_request,sshd,HTTPS,443,success,Low,Brazil,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000200,2026-06-11 15:55:50,192.168.1.15,192.168.1.101,FW01,jhonatan,SID-701675,ssh,nginx,TCP,53,success,Low,Germany,Chrome/126.0,allowed,DNS,Normal user activity detected
+EVT-000774,2026-06-11 09:07:18,91.240.118.172,10.0.0.10,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000245,2026-06-11 19:14:55,192.168.1.20,10.0.0.10,WEB01,jhonatan,SID-619392,ssh,sshd,UDP,53,failed,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000044,2026-06-11 16:10:31,192.168.1.10,192.168.1.100,WEB01,analyst,SID-260782,login,sshd,TCP,80,success,Medium,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000375,2026-06-11 16:56:44,10.0.0.5,192.168.1.101,WEB01,root,SID-707326,ssh,systemd-resolved,UDP,8080,success,Low,Brazil,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000338,2026-06-11 14:18:49,10.0.0.5,192.168.1.100,WEB02,analyst,SID-988300,http_request,apache2,SSH,80,success,Low,Germany,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000197,2026-06-11 14:42:31,10.0.0.5,10.0.0.10,WEB01,root,SID-403930,login,nginx,HTTPS,80,success,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000391,2026-06-11 17:33:45,10.0.0.5,192.168.1.100,FW01,guest,SID-198328,ssh,nginx,SSH,80,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000004,2026-06-11 11:04:22,10.0.0.8,192.168.1.101,WEB01,jhonatan,SID-860773,ssh,nginx,SSH,80,success,Low,Germany,Chrome/126.0,logged,SSH,Normal user activity detected
+EVT-000776,2026-06-11 09:07:30,91.240.118.172,10.0.0.10,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000365,2026-06-11 09:44:46,192.168.1.20,192.168.1.101,DB01,service_account,SID-325095,http_request,sshd,UDP,53,failed,Low,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000513,2026-06-11 09:59:20,10.0.0.8,10.0.0.10,WEB01,guest,SID-390206,ssh,sshd,SSH,53,success,Medium,Germany,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000860,2026-06-11 10:03:56,91.240.118.172,192.168.1.101,WEB02,unknown,SID-727238,port_scan,firewall,TCP,8080,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000535,2026-06-11 13:32:04,192.168.1.15,192.168.1.101,DB01,service_account,SID-616923,login,nginx,HTTP,53,failed,Low,United States,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000829,2026-06-11 10:01:52,91.240.118.172,192.168.1.101,DB01,unknown,SID-416450,port_scan,firewall,TCP,443,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000838,2026-06-11 10:02:28,91.240.118.172,192.168.1.101,DB01,unknown,SID-464984,port_scan,firewall,TCP,443,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000572,2026-06-11 08:31:40,10.0.0.8,192.168.1.101,WEB02,root,SID-563678,ssh,sshd,SSH,443,success,Low,United States,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000909,2026-06-11 11:04:40,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-754534,http_request,nginx,HTTP,443,blocked,High,Netherlands,curl/8.5.0,detected,Apache,Suspicious HTTP request detected
+EVT-000018,2026-06-11 14:50:34,10.0.0.8,192.168.1.101,DB01,admin,SID-740120,dns_query,sshd,HTTPS,443,success,Medium,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000920,2026-06-11 11:06:30,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-377466,http_request,nginx,HTTP,80,failed,High,China,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000933,2026-06-11 12:02:00,203.0.113.10,192.168.1.101,WEB01,admin,SID-645161,suspicious_login,sshd,SSH,22,success,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000503,2026-06-11 09:10:18,10.0.0.8,10.0.0.10,WEB02,service_account,SID-287147,ssh,apache2,TCP,22,success,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000413,2026-06-11 08:36:10,192.168.1.10,10.0.0.10,AUTH01,analyst,SID-427020,dns_query,systemd-resolved,SSH,443,success,Medium,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000908,2026-06-11 11:04:30,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-159236,http_request,apache2,HTTP,443,failed,Medium,Netherlands,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000959,2026-06-11 12:28:00,45.155.205.233,192.168.1.100,AUTH01,admin,SID-957383,suspicious_login,sshd,SSH,22,success,High,Russia,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000984,2026-06-11 13:00:46,185.220.101.45,10.0.0.10,FW01,unknown,SID-922273,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000841,2026-06-11 10:02:40,91.240.118.172,192.168.1.100,WEB01,unknown,SID-101134,port_scan,firewall,TCP,23,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000701,2026-06-11 09:00:00,91.240.118.172,10.0.0.10,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000940,2026-06-11 12:09:00,91.240.118.172,192.168.1.101,WEB01,root,SID-813199,suspicious_login,sshd,SSH,22,success,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000616,2026-06-11 09:47:32,192.168.1.20,192.168.1.101,WEB02,guest,SID-128874,ssh,nginx,SSH,22,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000541,2026-06-11 16:11:55,10.0.0.5,10.0.0.10,DB01,service_account,SID-807000,dns_query,systemd-resolved,UDP,80,success,Low,Germany,Firefox/127.0,allowed,SSH,Normal user activity detected
+EVT-000592,2026-06-11 11:49:02,192.168.1.20,10.0.0.10,AUTH01,service_account,SID-466171,ssh,sshd,HTTP,8080,success,Low,Brazil,Mozilla/5.0,logged,Apache,Normal user activity detected
+EVT-000550,2026-06-11 16:52:32,192.168.1.15,10.0.0.10,AUTH01,admin,SID-926470,login,apache2,HTTP,22,success,Low,Germany,Mozilla/5.0,allowed,SSH,Normal user activity detected
+EVT-000398,2026-06-11 15:24:22,192.168.1.15,10.0.0.10,WEB02,analyst,SID-143247,dns_query,apache2,HTTPS,53,failed,Low,Brazil,Firefox/127.0,allowed,Nginx,Normal user activity detected
+EVT-000085,2026-06-11 10:07:34,10.0.0.5,192.168.1.100,AUTH01,service_account,SID-305033,dns_query,sshd,UDP,22,success,Medium,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000979,2026-06-11 13:00:36,185.220.101.45,10.0.0.10,FW01,unknown,SID-157670,icmp_sweep,firewall,ICMP,0,blocked,Medium,Russia,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000432,2026-06-11 19:54:47,192.168.1.10,192.168.1.101,AUTH01,analyst,SID-167377,login,nginx,UDP,443,success,Low,Germany,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000339,2026-06-11 11:39:51,192.168.1.10,10.0.0.10,DB01,service_account,SID-759380,http_request,apache2,SSH,22,failed,Low,United States,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000804,2026-06-11 10:00:12,91.240.118.172,192.168.1.101,DB01,unknown,SID-393138,port_scan,firewall,TCP,53,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000643,2026-06-11 16:16:26,192.168.1.10,10.0.0.10,WEB01,analyst,SID-229614,http_request,apache2,HTTP,22,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000130,2026-06-11 16:30:19,192.168.1.20,10.0.0.10,WEB01,admin,SID-675263,ssh,sshd,UDP,80,success,Low,Brazil,Mozilla/5.0,logged,SSH,Normal user activity detected
+EVT-000221,2026-06-11 12:24:17,10.0.0.8,192.168.1.101,DB01,root,SID-968921,http_request,sshd,UDP,53,success,Medium,Germany,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000952,2026-06-11 12:21:00,185.220.101.45,10.0.0.10,WEB01,root,SID-500603,suspicious_login,sshd,SSH,22,failed,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000319,2026-06-11 18:11:00,10.0.0.8,192.168.1.101,WEB01,guest,SID-855637,http_request,nginx,HTTPS,8080,success,Low,Germany,Mozilla/5.0,allowed,Syslog,Normal user activity detected
+EVT-000986,2026-06-11 13:00:50,185.220.101.45,192.168.1.101,FW01,unknown,SID-260276,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000812,2026-06-11 10:00:44,91.240.118.172,192.168.1.101,DB01,unknown,SID-167450,port_scan,firewall,TCP,3306,blocked,High,Netherlands,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000224,2026-06-11 12:11:55,192.168.1.20,192.168.1.100,DB01,jhonatan,SID-641383,http_request,apache2,HTTPS,22,success,Low,United States,Firefox/127.0,logged,DNS,Normal user activity detected
+EVT-000222,2026-06-11 10:01:48,10.0.0.5,192.168.1.100,WEB02,service_account,SID-863176,ssh,systemd-resolved,HTTPS,53,failed,Medium,Germany,Firefox/127.0,logged,Apache,Normal user activity detected
+EVT-000003,2026-06-11 14:08:13,192.168.1.20,192.168.1.101,WEB01,service_account,SID-608786,http_request,apache2,TCP,443,success,Medium,United States,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000301,2026-06-11 11:18:34,192.168.1.10,192.168.1.101,AUTH01,analyst,SID-876526,login,systemd-resolved,UDP,53,success,Medium,United States,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000368,2026-06-11 17:43:21,10.0.0.8,10.0.0.10,FW01,jhonatan,SID-935694,login,apache2,HTTPS,8080,success,Low,United States,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000318,2026-06-11 09:00:14,192.168.1.15,10.0.0.10,FW01,guest,SID-804752,ssh,apache2,SSH,22,failed,Medium,Germany,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000015,2026-06-11 18:59:08,10.0.0.5,192.168.1.101,AUTH01,jhonatan,SID-453916,dns_query,sshd,HTTP,80,success,Low,Germany,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000942,2026-06-11 12:11:00,203.0.113.10,192.168.1.101,WEB01,root,SID-156936,suspicious_login,sshd,SSH,22,success,Critical,Netherlands,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000603,2026-06-11 17:56:51,10.0.0.5,10.0.0.10,WEB01,analyst,SID-980086,ssh,systemd-resolved,UDP,8080,success,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000094,2026-06-11 09:59:26,192.168.1.10,10.0.0.10,WEB02,guest,SID-476991,ssh,sshd,SSH,443,success,Low,Germany,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000297,2026-06-11 18:38:08,192.168.1.20,192.168.1.101,AUTH01,jhonatan,SID-852829,ssh,apache2,UDP,80,success,Low,Germany,Firefox/127.0,logged,Syslog,Normal user activity detected
+EVT-000418,2026-06-11 09:22:08,192.168.1.20,192.168.1.101,WEB02,service_account,SID-204751,login,sshd,SSH,22,success,Medium,Germany,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000718,2026-06-11 09:01:42,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000631,2026-06-11 10:20:42,192.168.1.20,192.168.1.100,WEB02,root,SID-344547,http_request,apache2,TCP,53,success,Medium,Brazil,Chrome/126.0,logged,Nginx,Normal user activity detected
+EVT-000702,2026-06-11 09:00:06,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000002,2026-06-11 19:55:59,10.0.0.8,10.0.0.10,FW01,admin,SID-426012,ssh,nginx,HTTP,443,success,Medium,Brazil,Mozilla/5.0,logged,Syslog,Normal user activity detected
+EVT-000973,2026-06-11 13:00:24,185.220.101.45,192.168.1.101,FW01,unknown,SID-934064,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000350,2026-06-11 13:25:53,10.0.0.5,192.168.1.101,AUTH01,service_account,SID-316818,dns_query,apache2,HTTPS,8080,success,Low,Brazil,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000620,2026-06-11 18:26:47,192.168.1.15,192.168.1.100,WEB02,analyst,SID-602381,login,sshd,TCP,443,success,Medium,Brazil,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000904,2026-06-11 11:03:50,45.155.205.233,192.168.1.100,WEB02,anonymous,SID-260665,http_request,nginx,HTTPS,80,failed,High,Russia,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000207,2026-06-11 17:38:28,10.0.0.5,192.168.1.101,AUTH01,jhonatan,SID-787128,dns_query,systemd-resolved,HTTPS,8080,success,Low,Brazil,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000438,2026-06-11 18:49:06,192.168.1.15,192.168.1.101,WEB01,jhonatan,SID-432351,ssh,apache2,SSH,443,success,Low,Germany,curl/8.5.0,allowed,Apache,Normal user activity detected
+EVT-000289,2026-06-11 10:25:41,192.168.1.15,192.168.1.101,FW01,jhonatan,SID-988968,dns_query,nginx,SSH,8080,failed,Low,Germany,Chrome/126.0,logged,Syslog,Normal user activity detected
+EVT-000806,2026-06-11 10:00:20,91.240.118.172,192.168.1.100,DB01,unknown,SID-551552,port_scan,firewall,TCP,443,blocked,High,Russia,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000210,2026-06-11 16:55:26,192.168.1.10,192.168.1.100,FW01,jhonatan,SID-535211,http_request,nginx,HTTP,53,success,Low,Germany,curl/8.5.0,logged,DNS,Normal user activity detected
+EVT-000053,2026-06-11 13:29:35,10.0.0.8,10.0.0.10,WEB01,guest,SID-133187,login,nginx,HTTPS,22,success,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000584,2026-06-11 16:30:20,192.168.1.10,10.0.0.10,WEB01,jhonatan,SID-575970,http_request,sshd,HTTPS,22,failed,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000078,2026-06-11 12:34:53,192.168.1.10,192.168.1.100,WEB02,service_account,SID-727916,dns_query,apache2,SSH,80,failed,Medium,Germany,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000237,2026-06-11 12:12:54,192.168.1.10,192.168.1.100,AUTH01,guest,SID-959571,ssh,nginx,UDP,443,success,Low,United States,curl/8.5.0,logged,Apache,Normal user activity detected
+EVT-000383,2026-06-11 08:54:19,192.168.1.20,10.0.0.10,FW01,analyst,SID-624592,login,sshd,TCP,53,success,Low,Brazil,Mozilla/5.0,allowed,Apache,Normal user activity detected
+EVT-000268,2026-06-11 17:37:36,192.168.1.15,10.0.0.10,AUTH01,guest,SID-995280,http_request,nginx,HTTP,22,success,Low,United States,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000784,2026-06-11 09:08:18,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000869,2026-06-11 10:04:32,91.240.118.172,10.0.0.10,WEB01,unknown,SID-291310,port_scan,firewall,TCP,25,blocked,High,China,Nmap Scripting Engine,blocked,Firewall,Multiple connection attempts to different ports detected
+EVT-000412,2026-06-11 13:41:38,10.0.0.8,10.0.0.10,FW01,guest,SID-874742,dns_query,nginx,HTTPS,443,failed,Low,United States,Chrome/126.0,allowed,Apache,Normal user activity detected
+EVT-000565,2026-06-11 14:08:21,192.168.1.15,10.0.0.10,FW01,admin,SID-432251,login,systemd-resolved,HTTPS,22,failed,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-001000,2026-06-11 13:01:18,185.220.101.45,192.168.1.101,FW01,unknown,SID-611294,icmp_sweep,firewall,ICMP,0,blocked,Medium,Netherlands,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000785,2026-06-11 09:08:24,91.240.118.172,192.168.1.101,AUTH01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Netherlands,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000795,2026-06-11 09:09:24,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000598,2026-06-11 13:04:32,192.168.1.20,192.168.1.101,FW01,jhonatan,SID-144410,dns_query,apache2,HTTP,22,success,Low,United States,Firefox/127.0,logged,SSH,Normal user activity detected
+EVT-000179,2026-06-11 10:58:15,10.0.0.5,192.168.1.100,WEB02,guest,SID-849592,login,systemd-resolved,SSH,80,failed,Low,United States,Firefox/127.0,allowed,Syslog,Normal user activity detected
+EVT-000506,2026-06-11 09:48:36,192.168.1.10,192.168.1.100,WEB02,admin,SID-907949,login,systemd-resolved,HTTPS,22,failed,Low,Brazil,Firefox/127.0,allowed,DNS,Normal user activity detected
+EVT-000887,2026-06-11 11:01:00,45.155.205.233,192.168.1.101,WEB01,anonymous,SID-857318,http_request,nginx,HTTP,443,failed,High,China,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000686,2026-06-11 08:06:33,10.0.0.8,192.168.1.101,AUTH01,service_account,SID-676033,login,apache2,SSH,53,success,Low,Brazil,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000434,2026-06-11 17:40:43,192.168.1.15,10.0.0.10,DB01,guest,SID-784064,http_request,systemd-resolved,HTTP,22,success,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000522,2026-06-11 16:15:21,192.168.1.10,192.168.1.101,WEB01,jhonatan,SID-283983,login,nginx,TCP,8080,failed,Medium,Brazil,Chrome/126.0,allowed,Syslog,Normal user activity detected
+EVT-000050,2026-06-11 15:31:18,10.0.0.5,10.0.0.10,WEB01,analyst,SID-627770,http_request,apache2,HTTP,53,success,Low,Brazil,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000902,2026-06-11 11:03:30,45.155.205.233,192.168.1.100,WEB01,anonymous,SID-440390,http_request,apache2,HTTPS,443,blocked,Medium,Russia,curl/8.5.0,detected,Nginx,Suspicious HTTP request detected
+EVT-000125,2026-06-11 18:31:52,192.168.1.10,192.168.1.100,WEB02,root,SID-584624,dns_query,nginx,SSH,53,failed,Medium,Brazil,curl/8.5.0,logged,SSH,Normal user activity detected
+EVT-000998,2026-06-11 13:01:14,185.220.101.45,10.0.0.10,FW01,unknown,SID-484726,icmp_sweep,firewall,ICMP,0,blocked,Medium,China,ping,blocked,Firewall,Multiple ICMP requests detected
+EVT-000591,2026-06-11 10:15:37,10.0.0.8,10.0.0.10,FW01,analyst,SID-471434,login,nginx,HTTPS,443,success,Low,United States,Mozilla/5.0,logged,Nginx,Normal user activity detected
+EVT-000939,2026-06-11 12:08:00,203.0.113.10,192.168.1.100,AUTH01,admin,SID-830425,suspicious_login,sshd,SSH,22,failed,High,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000950,2026-06-11 12:19:00,203.0.113.10,192.168.1.101,AUTH01,root,SID-382009,suspicious_login,sshd,SSH,22,failed,Critical,China,OpenSSH_9.6,detected,SSH,Login attempt from suspicious country
+EVT-000232,2026-06-11 14:28:27,10.0.0.5,192.168.1.100,DB01,service_account,SID-350988,login,systemd-resolved,TCP,8080,success,Medium,United States,curl/8.5.0,allowed,SSH,Normal user activity detected
+EVT-000036,2026-06-11 13:21:58,192.168.1.15,192.168.1.100,WEB02,admin,SID-416667,dns_query,nginx,HTTP,22,success,Medium,United States,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000010,2026-06-11 09:50:56,192.168.1.20,192.168.1.100,AUTH01,analyst,SID-618918,login,apache2,TCP,53,success,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000768,2026-06-11 09:06:42,91.240.118.172,192.168.1.101,WEB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000507,2026-06-11 12:30:00,10.0.0.5,10.0.0.10,AUTH01,jhonatan,SID-502161,http_request,apache2,HTTP,8080,success,Low,Germany,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000533,2026-06-11 12:02:40,192.168.1.15,10.0.0.10,DB01,root,SID-817065,http_request,nginx,SSH,443,success,Low,United States,Chrome/126.0,logged,DNS,Normal user activity detected
+EVT-000380,2026-06-11 18:30:20,192.168.1.20,192.168.1.100,WEB01,root,SID-669547,dns_query,nginx,HTTPS,443,success,Low,United States,curl/8.5.0,logged,Nginx,Normal user activity detected
+EVT-000012,2026-06-11 17:28:48,192.168.1.10,192.168.1.101,WEB01,root,SID-568243,http_request,nginx,UDP,443,failed,Low,Brazil,Chrome/126.0,allowed,Nginx,Normal user activity detected
+EVT-000308,2026-06-11 19:16:55,192.168.1.15,192.168.1.100,WEB01,guest,SID-791929,login,systemd-resolved,HTTPS,8080,failed,Low,Brazil,Firefox/127.0,allowed,Apache,Normal user activity detected
+EVT-000928,2026-06-11 11:07:50,45.155.205.233,192.168.1.101,WEB02,anonymous,SID-181975,http_request,apache2,HTTPS,443,failed,High,Russia,curl/8.5.0,blocked,Nginx,Suspicious HTTP request detected
+EVT-000713,2026-06-11 09:01:12,91.240.118.172,192.168.1.101,DB01,service_account,SID-474310,brute_force,sshd,SSH,22,failed,High,Russia,OpenSSH_9.6,detected,SSH,Multiple failed SSH login attempts detected
+EVT-000074,2026-06-11 11:22:02,192.168.1.15,192.168.1.101,WEB01,admin,SID-720703,http_request,sshd,TCP,22,success,Low,Germany,Mozilla/5.0,allowed,Nginx,Normal user activity detected
+EVT-000401,2026-06-11 14:49:37,192.168.1.10,192.168.1.101,DB01,analyst,SID-580467,http_request,nginx,SSH,443,failed,Low,United States,curl/8.5.0,allowed,Nginx,Normal user activity detected
+EVT-000038,2026-06-11 18:55:16,192.168.1.20,10.0.0.10,WEB02,jhonatan,SID-947508,login,sshd,TCP,22,success,Medium,Brazil,curl/8.5.0,allowed,DNS,Normal user activity detected
+EVT-000082,2026-06-11 10:58:41,192.168.1.10,192.168.1.101,FW01,admin,SID-171783,http_request,systemd-resolved,UDP,53,success,Low,Brazil,Mozilla/5.0,logged,DNS,Normal user activity detected
+EVT-000198,2026-06-11 16:08:54,192.168.1.20,192.168.1.101,WEB01,service_account,SID-418644,http_request,sshd,HTTP,443,success,Medium,Brazil,Firefox/127.0,logged,SSH,Normal user activity detected
