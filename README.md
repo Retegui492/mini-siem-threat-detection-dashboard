@@ -1,56 +1,85 @@
-# 🛡️ Mini SOC – Threat Detection Dashboard
+# 🛡️ Mini SIEM – Behavioral Threat Detection Dashboard
 
-🇧🇷 **Portuguese version available here:** [README-PT.md](README-PT.md)
-
-**This is project is part of my cybersecurity portfolio.**
+🇧🇷 Portuguese version: [README-PT.md](README-PT.md)
 
 ---
 
-An educational project designed to simulate a small **Security Operations Center (SOC)** by performing log analysis, threat detection, and data visualization through an interactive dashboard.
+## 📖 Overview
 
-This project is part of my cybersecurity portfolio and was built to demonstrate practical skills in **SOC operations**, **log analysis**, **threat detection**, and **data visualization**.
+**Mini SIEM** is a Python-based **Security Information and Event Management (SIEM)** simulation designed for **Blue Team studies, cybersecurity training and portfolio purposes**.
 
-## 📌 Objective
+The project generates realistic security logs, parses and normalizes events, applies **behavioral detection rules using sliding-window correlation**, maps detections to the **MITRE ATT&CK Framework**, and visualizes alerts through an interactive **Streamlit dashboard**.
 
-The main objective of this project is to demonstrate practical knowledge in:
-
-* Log analysis
-* Threat detection
-* Security monitoring
-* Data visualization
-* Python for Cyber Security
-* Blue Team Operations
+The objective is to simulate how a modern SIEM platform detects suspicious activity and assists SOC analysts during incident investigation.
 
 ---
 
 ## 🚀 Features
 
-* 📄 Log ingestion from CSV files
-* 🚨 Suspicious event detection
-* 📊 Interactive dashboard
-* 🔥 Alert counter by severity level
-* 🌐 Top IP addresses by number of events
-* ⏰ Incident timeline
-* 🔍 Search and filtering capabilities
-* 📁 Event history
-* 📈 Dashboard cards with key metrics:
+* 📄 Security log generation
+* 🔍 Log parsing and normalization
+* 🧠 Behavioral threat detection engine
+* 🚨 Brute Force detection
+* 🌐 Port Scan detection
+* 📡 ICMP Sweep detection
+* 🔐 Suspicious Login detection
+* 🌍 Suspicious HTTP Request detection
+* 🎯 MITRE ATT&CK mapping
+* 📊 Interactive Streamlit dashboard
+* 📁 CSV export for filtered alerts
+* 🔎 Dynamic filtering by:
 
-  * Total logs
-  * Total alerts
-  * Critical events
-  * Unique IP addresses
+  * Alert Type
+  * Country
+  * Severity
+  * Protocol
+  * Source IP
+
+---
+
+## 🏗️ Architecture
+
+```text
+generate_logs.py
+        │
+        ▼
+sample_logs.csv
+        │
+        ▼
+log_parser.py
+        │
+        ▼
+Behavioral Detection Engine
+        │
+        ├── Brute Force
+        ├── Port Scan
+        ├── ICMP Sweep
+        ├── Suspicious Login
+        └── Suspicious HTTP Request
+        │
+        ▼
+Interactive Streamlit Dashboard
+```
+
+---
+
+## 🛠️ Technologies
+
+* Python
+* Pandas
+* Streamlit
+* Plotly
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-mini-soc-threat-detection-dashboard/
+mini-siem/
 │
 ├── app.py
-├── README.md
-├── README-PT.md
-├── requirements.txt
+├── dashboard.py
+├── generate_logs.py
 │
 ├── data/
 │   └── sample_logs.csv
@@ -61,27 +90,71 @@ mini-soc-threat-detection-dashboard/
 ├── utils/
 │   └── log_parser.py
 │
-└── screenshots/
+├── screenshots/
+│
+├── README.md
+└── README-PT.md
 ```
-
-## 🛠️ Technologies
-
-* Python
-* Streamlit
-* Pandas
-* Plotly
 
 ---
 
-## 🎯 Educational Purpose
+## 🚨 Detection Rules
 
-This project was developed for educational and portfolio purposes, simulating concepts commonly used in **Security Operations Centers (SOC)** and **Blue Team environments**.
+Current behavioral detections include:
+
+* Brute Force (Sliding Window Correlation)
+* Port Scan
+* ICMP Sweep
+* Suspicious Login
+* Suspicious HTTP Request
+
+Instead of relying on predefined attack labels, detections are performed by analyzing behavioral patterns present in the generated logs.
+
+---
+
+## 🎯 MITRE ATT&CK Coverage
+
+| Technique | Description                       |
+| --------- | --------------------------------- |
+| T1110     | Brute Force                       |
+| T1046     | Network Service Discovery         |
+| T1018     | Remote System Discovery           |
+| T1078     | Valid Accounts                    |
+| T1190     | Exploit Public-Facing Application |
+
+---
+
+## 📊 Dashboard Features
+
+The interactive dashboard provides:
+
+* Executive metrics
+* Alert distribution
+* MITRE ATT&CK visualization
+* Country analysis
+* Top attacking IPs
+* Incident timeline
+* Interactive alert table
+* CSV export of filtered alerts
+
+---
+
+
+## 🔮 Future Improvements
+
+Planned enhancements include:
+
+* Real-time log ingestion
+* Live monitoring
+* Mini EDR integration
+* Threat Intelligence enrichment
+* GeoIP visualization
+* SOAR automation
+* Email alerting
+* IOC correlation
 
 ---
 
 ## 👨‍💻 Author
 
-**Jhonatan Ribeiro**
-
-* 🎓 Bachelor's Degree in Computer Science
-* 🛡️ FIAP Post Tech – Defensive Cyber Security (Blue Team Operations)
+Developed by **Jhonatan Ribeiro** for educational purposes and cybersecurity portfolio projects.
