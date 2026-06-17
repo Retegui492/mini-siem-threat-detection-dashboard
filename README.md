@@ -1,5 +1,11 @@
 # 🛡️ Mini SIEM – Behavioral Threat Detection Dashboard
 
+## 🌐 Live Demo
+
+Access the deployed application here:
+
+https://mini-siem-dashboard.streamlit.app
+
 🇧🇷 Portuguese version: [README-PT.md](README-PT.md)
 
 ---

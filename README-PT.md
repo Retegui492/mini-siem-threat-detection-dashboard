@@ -1,5 +1,11 @@
 # 🛡️ Mini SIEM – Dashboard de Detecção Comportamental de Ameaças
 
+## 🌐 Demonstração Online
+
+Acesse a aplicação publicada:
+
+https://mini-siem-dashboard.streamlit.app
+
 🇺🇸 English version: [README.md](README.md)
 
 ---
